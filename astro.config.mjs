@@ -18,6 +18,9 @@ export default defineConfig({
     "/epistolas/21_prueba-con-el-martes": "/epistolas/21-prueba-con-el-martes/",
     // La URL principal de la #23 es exactamente la enviada por email, incluido el guion bajo.
     "/epistolas/23-dale-oxigeno-a-tu-mente": "https://www.eudemonia.es/epistolas/23_dale-oxigeno-a-tu-mente/",
+    // El email de MailerLite del 29-nov-2026 enlazó por error el slug con guion bajo.
+    // La canónica publicada de la #24 usa solo guiones.
+    "/epistolas/24_te-duro-tres-dias": "/epistolas/24-te-duro-tres-dias/",
     // Borrador de la página de venta del CreaTuVida (sep-2026), ya publicado en /creatuvida/.
     // Se conserva porque el enlace se compartió con Pablo.
     "/creatuvida-borrador-9f2c": "/creatuvida/",
