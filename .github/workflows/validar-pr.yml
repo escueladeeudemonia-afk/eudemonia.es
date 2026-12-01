@@ -28,6 +28,10 @@ jobs:
         run: npm run build
       - name: Revisar páginas y recursos generados
         run: npm run smoke
+      - name: Probar nginx con web y backend editorial de versiones distintas
+        run: |
+          docker pull nginx:alpine
+          node scripts/comprobar-editorial-proxy.mjs
       - name: Probar el panel editorial sin publicaciones ni conexiones externas
         run: node scripts/comprobar-editorial-navegador.mjs
       - name: Probar formulario en Chromium con envíos interceptados

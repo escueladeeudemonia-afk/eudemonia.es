@@ -66,6 +66,10 @@ try {
   await call('Page.enable'); await call('Runtime.enable'); await call('Fetch.enable', { patterns: [{ urlPattern: '*' }] });
   await call('Emulation.setDeviceMetricsOverride', { width: 1365, height: 1000, deviceScaleFactor: 1, mobile: false });
   await call('Page.navigate', { url: `${origin}/admin/` }); await wait(`document.getElementById('login-view')?.hidden === false`);
+  await js('document.fonts.ready');
+  assert.match(await js('getComputedStyle(document.body).fontFamily'), /Poppins/, 'El panel debe cargar la tipografía de marca');
+  assert.equal(await js('getComputedStyle(document.documentElement).backgroundColor'), 'rgb(251, 250, 247)', 'El panel debe conservar el fondo papel');
+  assert.equal(await js("getComputedStyle(document.querySelector('#login-form .primary')).backgroundColor"), 'rgb(143, 2, 61)', 'Los botones deben conservar el granate');
   await screenshot('login.png');
   await fill('[name=email]', 'editora@example.test'); await fill('[name=password]', password);
   await js(`document.getElementById('login-form').requestSubmit()`); await wait(`!document.getElementById('dashboard').hidden`);
