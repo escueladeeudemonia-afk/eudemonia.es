@@ -6,7 +6,7 @@ estado_proyecto: activo
 responsable: Fran
 personas: Pablo Tovar (decisor), Toñi (podcast); deploy automático a producción en cada merge
 actualizado: 2026-12-01
-actualizado_por: Codex (estilos del panel y episodio 68 publicado, EDE-045)
+actualizado_por: Codex (publicador activado y episodio 68 reconciliado, EDE-045)
 ultima_sync_pm: 2026-10-19
 ---
 
@@ -35,11 +35,9 @@ Leyenda Estado: `[ ]` pendiente · `[~]` en curso · `[!]` bloqueada · `[x]` he
 
 ### Detalle
 
-- **Activación del admin · EDE-045 · continuación 1-dic** — Consola del servidor accesible con los accesos existentes; backend healthy, API de publicación todavía false y episodio 68 en draft v10. GitHub con Google requiere confirmación de Fran en el iPhone; aviso inicial caducado. La revisión automática rechaza crear la credencial temporal de Coolify para configurar/desplegar. Se pide autorización concreta para limitarla al servicio editorial, una hora y revocación final. Sin token nuevo ni modificaciones del backend. [Cambio preparado y pasos](docs/2026-12-01-activacion-publicador.md).
+- **Activación del admin · EDE-045 · 1-dic** — Activada con la credencial dedicada de la cuenta propietaria que Fran guarda en EDE `sxrsa645bzxgdx3uwmw46kyoia`; caduca 1-mar-2027 00:00 Madrid. Solo runtime, mismo SHA/volumen/cuentas; reinicio terminado a las 18:37:37. Tokens Coolify temporales revocados y 401 comprobado. API/Chromium a las 18:38:22 confirman publicación y programación habilitadas, confirmación real cancelada, estilos/móvil/vista previa y cero escrituras de contenido. Episodio 68 reconciliado a v11/published tras copia y verificación. Pendiente observar siguiente publicación genuina de extremo a extremo; no publicar contenido ficticio para cerrar EDE-045. [Ejecución y límites](docs/2026-12-01-activacion-publicador.md).
 
-- **Episodio 68 · EDE-045 · 1-dic** — «Regalas mucho. Y regalas mal.» publicado por orden expresa de Fran con el borrador v10 íntegro. PR #105, merge `31148e3` a las 17:00:39 de Madrid; verificación pública a las 17:01:21: revisión, fecha, canonical, índice, RSS, sitemap y reproductor correctos. Check, 93 pruebas, build/smoke y CI aprobados. El panel sigue en draft hasta reconciliar el estado; no repetir la publicación. La activación del botón continúa pendiente y EDE-045 permanece abierta. [Evidencia](docs/publicacion-episodio-68.md).
-
-- **Activación de Publicar ahora · EDE-045 · 1-dic** — API real confirma publicación apagada, un borrador y cero trabajos pendientes. Corrección tras la pregunta de Fran: el campo de usuario de GitHub es una instrucción de login con Google, mal interpretada por el operador; se retira la petición de cambiar esa contraseña. Cuenta Soyfranlledo y permiso push confirmados por API. Falta preparar la credencial dedicada mediante autenticación correcta y resolver el rechazo del acceso Coolify. No se alteró el contenido ni se activó el servicio sin credencial. Hecho cuando: credencial dedicada instalada, controles operativos y publicación autorizada verificada de extremo a extremo. [Comprobaciones y continuación](docs/2026-12-01-activacion-publicador.md).
+- **Episodio 68 · EDE-045 · 1-dic** — «Regalas mucho. Y regalas mal.» publicado por orden expresa de Fran con el borrador v10 íntegro. PR #105, merge `31148e3` a las 17:00:39 de Madrid; verificación pública a las 17:01:21: revisión, fecha, canonical, índice, RSS, sitemap y reproductor correctos. Check, 93 pruebas, build/smoke y CI aprobados. Reconciliado posteriormente a v11/published tras copia, comprobación pública y control de versión; no repetir la publicación. El botón se activa después; queda comprobar la siguiente publicación genuina y EDE-045 permanece abierta. [Evidencia](docs/publicacion-episodio-68.md).
 
 - **Estilos del panel · EDE-045 · 1-dic** — Reparación publicada mediante PR #104, merge `cc707e8` a las 16:07 de Madrid. Confirmado CSS global 404 por servir HTML de un backend antiguo y recursos de la web actual; panel/vista previa y recursos ahora comparten build y solo la API se deriva al servicio privado. Check, 93 pruebas, build/smoke, nginx real y CI completos aprobados. HTTPS/Chromium con Fran verificados a las 16:09: tipografía, colores, escritorio/móvil, vista previa y login/logout correctos; cero recursos fallidos, un borrador real intacto y ninguna publicación. Criterio de reparación cumplido; no activa el publicador ni cierra EDE-045. [Evidencia](docs/2026-12-01-panel-estilos.md).
 
