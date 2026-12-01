@@ -4,12 +4,14 @@ El 1-dic-2026, después de reparar los estilos (PR #104), Fran comunica que «Pu
 
 ## Comprobaciones de esta sesión
 
+**Corrección del diagnóstico tras la pregunta de Fran:** el elemento «Negocio → GitHub» contiene literalmente «Inicia sesión con Google» en el campo `username`. El operador anterior envió ese texto como usuario; su rechazo **no acredita una contraseña incorrecta**. La petición de actualizar la contraseña de GitHub fue incorrecta y se ha retirado. La API autenticada del VPS confirma la cuenta **Soyfranlledo (Fran Lledó)** y permiso `push` en `escueladeeudemonia-afk/eudemonia.es` (sin `admin`/`maintain`). Falta completar la autenticación web correcta para preparar la credencial dedicada; no copiar la credencial de `gh` al backend. El rechazo de Coolify se comprobó con un email real y continúa pendiente.
+
 - Acceso real de Fran al panel: correcto. API: `publishingEnabled=false`, un contenido en estado `draft` y cero trabajos asociados. Logout de la sesión de comprobación completado. No se modificó ni se publicó el borrador.
 - «Negocio → GitHub», item `ex472k5shzzfvesvxv6mkiigje`: intento único por el formulario nativo en Chromium. GitHub devuelve `Incorrect username or password.`. El elemento indica última actualización 16-nov; no tiene campos de acceso duplicados. No se ha intentado recuperar/cambiar la contraseña ni crear una credencial con el token personal de `gh`.
 - «EDE → Coolify Eudemonía», item `ykecxxrwovoezbdrfvbmozmecu`: el operador HTTP ya existente no inicia sesión. Verificación mediante el formulario nativo en Chromium: `These credentials do not match our records.`. No se ha modificado la instancia, las variables ni el servicio editorial.
 - Los navegadores de comprobación son efímeros y se han cerrado. Credenciales solo en memoria; ninguna contraseña, cookie o token se ha copiado a estos documentos.
 
-Se solicita a Fran actualizar ambos accesos en 1Password (o iniciar sesión de forma interactiva). La autorización para completar la activación existe; falta acceso operativo válido, no otro permiso de despliegue. La contraseña no se solicita por chat.
+Se solicitó inicialmente actualizar ambos accesos; la petición sobre GitHub se retira por el error de interpretación documentado arriba. Revisar su acceso mediante Google y resolver por separado el rechazo de Coolify. La autorización para completar la activación existe; falta acceso operativo válido, no otro permiso de despliegue. La contraseña no se solicita por chat.
 
 ## Continuación
 
