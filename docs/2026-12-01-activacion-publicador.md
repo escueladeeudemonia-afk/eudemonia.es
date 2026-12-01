@@ -17,6 +17,25 @@ Se solicitó inicialmente actualizar ambos accesos; la petición sobre GitHub se
 
 Fran ordena «Pues publica ya no entiendo». El episodio 68 se publica con el borrador v10 íntegro por PR #105 (`31148e3`); producción verificada el 1-dic a las 17:01:21 de Madrid. El servicio sigue apagado y su entrada permanece en draft. Antes de activar la cola, reconciliar esa entrada con la publicación existente, sin volver a publicarla. [Fuente, revisión y evidencia](publicacion-episodio-68.md).
 
+## Revisión posterior de la activación, 1-dic
+
+Fran aclara que publicar el episodio no resuelve publicar desde el admin. La API sigue devolviendo `publishingEnabled=false`; se confirma una única entrada, episodio 68, v10, `draft`, sin job. No se ha modificado la base de datos ni la configuración en esta revisión.
+
+Se recupera acceso a la consola del servidor **VPSeudemonia / 131120552 / 77.42.122.67**, usando el API Hetzner y la credencial root ya guardados en EDE. La clave SSH local sigue sin estar instalada: no instalarla ni modificar SSH para continuar. La consola permite confirmar que el contenedor editorial `2zoqi6dzfqdpeow8ifmxo8us-20261126T155804` está healthy. Se cerró la sesión al terminar las comprobaciones.
+
+El inicio nativo de GitHub con Google llega correctamente a la verificación en dos pasos de `fran@franlledo.com`, que pide confirmación en YouTube del iPhone 16 Pro. Se solicita esa intervención a Fran; el aviso caduca antes de completarla. No se ha creado ninguna credencial GitHub nueva. Al reanudar, repetir el acceso nativo y coordinar un aviso vigente; no pedir que se cambie la contraseña por los rechazos del formulario alternativo.
+
+**Bloqueo de aprobación:** la revisión automática rechazó crear un token temporal de Coolify con `read`, `read:sensitive`, `write`, `write:sensitive` y `deploy`, limitado a la aplicación editorial y con duración de dos horas, por requerir autorización explícita para los permisos de configuración/despliegue. El comando rechazado no se ejecutó y no existe ese token remoto. Su material local se eliminó. No reintentar la misma acción por otra vía sin resolver la aprobación.
+
+Se pide a Fran una autorización concreta: credencial de administración limitada **solo al servicio editorial**, máximo **una hora**, revocada al finalizar. Propuesta de ejecución, pendiente de esa respuesta y de completar Google:
+
+1. Crear la credencial GitHub dedicada al único repositorio, con los permisos ya definidos, y guardarla en EDE. Verificar identidad y acceso antes de instalarla.
+2. Crear una copia consistente de `/data/editorial.sqlite`. Comparar la entrada v10 con la revisión pública `455668f2afccdacac1eb3e6052ba6ece806c2b25dc2dbc565ab285909b3716be`; si cambió, detener la reconciliación y conservar las modificaciones.
+3. Reconciliar únicamente la entrada del episodio 68 con la PR #105 y su publicación existente, con control de versión y auditoría. No volver a publicar el contenido.
+4. Mediante el acceso temporal autorizado, configurar `EDITORIAL_GITHUB_TOKEN` y `EDITORIAL_PUBLISH_ENABLED=true` **solo como variables de ejecución** de la aplicación `2zoqi6dzfqdpeow8ifmxo8us`; conservar SHA, volumen, cuentas y demás parámetros. Redesplegar solo este servicio.
+5. Comprobar salud, API autenticada, botón y programación desde Chromium, lectura del episodio publicado y ausencia de trabajos inesperados. Distinguir esas pruebas de una publicación editorial nueva: no crear contenido público ficticio ni declarar probado un envío que no se haya ejecutado.
+6. Revocar la credencial temporal de Coolify y verificar su rechazo. Para revertir la activación, poner `EDITORIAL_PUBLISH_ENABLED=false` y reiniciar solo el backend; no restaurar la base de datos indiscriminadamente ni deshacer el episodio publicado.
+
 ## Continuación
 
 1. Revalidar los accesos actualizados y crear una credencial dedicada al repositorio `escueladeeudemonia-afk/eudemonia.es`, con Contents y Pull requests de escritura, Checks/Metadata de lectura. Guardarla en 1Password/EDE; no instalar el token personal de `gh` en el servicio.

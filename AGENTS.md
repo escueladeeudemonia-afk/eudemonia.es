@@ -18,6 +18,8 @@ Publicación automática todavía apagada: falta la credencial dedicada de GitHu
 
 **Episodio 68, 1-dic:** publicado por orden expresa de Fran mediante PR #105 (`31148e3`), verificado en producción a las 17:01 de Madrid. Se conserva exactamente el borrador v10. El panel todavía lo muestra como borrador: antes de activar el publicador, reconciliar la entrada `1fce2beb-84cb-4287-ad5a-1acd2f0b2b38` con esta publicación; no duplicarla. [Evidencia y continuación](docs/publicacion-episodio-68.md).
 
+**Continuación del admin, 1-dic:** acceso de consola al servidor recuperado con las credenciales existentes; no se instaló SSH ni se cambió la configuración. Google requiere confirmación en el iPhone para el acceso GitHub. La revisión automática rechazó el token temporal de Coolify para configurar/desplegar: se pidió autorización concreta para una credencial limitada al backend, por una hora y revocada al terminar. Pendiente de respuesta; no saltarse el rechazo ni afirmar que el botón está activo. [Plan exacto y bloqueo](docs/2026-12-01-activacion-publicador.md).
+
 ## Qué es y para qué
 
 Web de la **Fundación Eudemonía** (nombre legal: *Fundación Escuela de Eudemonía*), publicada en **https://eudemonia.es**. La fundación se dedica al desarrollo del liderazgo en organizaciones con propósito y al autoliderazgo personal ("vivir una buena vida"), combinando filosofía práctica (estoicismo), ciencia y experiencia real. La figura central del contenido es **Pablo Tovar** (autor de las epístolas, presentador del podcast y autor del libro *Coaching para líderes cotidianos*). Pablo es quien decide; Toñi entrega textos del podcast. Fran forma parte del equipo de la fundación (aparece en `public/equipo/`) y mantiene técnicamente el repo; el contenido editorial es de Pablo.
