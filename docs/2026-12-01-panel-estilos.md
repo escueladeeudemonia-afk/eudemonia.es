@@ -27,6 +27,17 @@ Este apartado sustituye la indicación del runbook del 26-nov de derivar todo `/
 
 ## Despliegue
 
-Preparado sobre `f7138d4` (main vigente), rama `fix/panel-estilos-20261201`, árbol `webs/eudemonia.es/worktrees/panel-estilos-20261201`. El canónico y el árbol editorial anterior conservan su estado. Pendiente completar PR/CI, despliegue y comprobación HTTPS.
+Preparado sobre `f7138d4` (main vigente), rama `fix/panel-estilos-20261201`, árbol `webs/eudemonia.es/worktrees/panel-estilos-20261201`. El canónico y el árbol editorial anterior conservan su estado.
+
+[PR #104](https://github.com/escueladeeudemonia-afk/eudemonia.es/pull/104) fusionada el **1-dic-2026 a las 16:07:39 de Madrid**, merge `cc707e8407a2da440b898cacaa84d24aa273a927`, tras [CI completo aprobado](https://github.com/escueladeeudemonia-afk/eudemonia.es/actions/runs/46674928394). Coolify desplegó la web; backend y volumen editorial no se modificaron.
+
+Verificación HTTPS final a las **16:09:23 de Madrid**:
+
+- HTML del panel ya referencia `/_astro/index.DQuIBPdO.css` (200, 47.814 bytes); CSS específico y JS también responden 200.
+- Chromium real, acceso de Fran: login/logout, Poppins, fondo papel y botones granate, editor a 1365 y 390 px, pegado y vista previa correctos. Captura de escritorio de producción inspeccionada visualmente.
+- Cero recursos fallidos y cero peticiones a terceros. Un borrador real conservado íntegramente (lista antes/después idéntica); ensayo con texto ficticio sin guardar, con escrituras de borradores y publicaciones bloqueadas en la prueba.
+- La publicación sigue apagada como antes: la reparación de estilos no activa ese circuito pendiente.
+
+Evidencia sin datos de acceso: `entregables/panel-estilos-20261201/produccion/resultado.json` y capturas en esa carpeta de la raíz del proyecto. El acceso existente de Fran contiene campos duplicados vacíos y poblados en 1Password; para el QA se seleccionaron los valores únicos poblados únicamente en memoria, sin cambiar el elemento ni copiar credenciales a disco.
 
 Recuperación: revertir el cambio de nginx mediante PR si fuese necesario, conservando el servicio y volumen editorial. Esa reversión recuperaría también la dependencia de los hashes antiguos; no presentarla como una reparación de estilos.
