@@ -1,7 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 
-const updatedAt = "5 de agosto de 2026";
+const updatedAt = "2 de diciembre de 2026";
 ---
 
 <Base
@@ -40,16 +40,16 @@ const updatedAt = "5 de agosto de 2026";
           campaña te trajo hasta aquí. Caducan a los dos años y a los noventa días, respectivamente.
         </li>
         <li>
-          <strong>Si rechazas, no se guarda ninguna cookie</strong> ni se registra ningún identificador
-          que permita reconocerte. Tu elección se recuerda en el almacenamiento local del navegador, que
+          <strong>Si rechazas, no se guarda ninguna cookie</strong> de medición ni se envían identificadores
+          de cookies para reconocerte. Tu elección se recuerda en el almacenamiento local del navegador, que
           no es una cookie y no viaja a ningún servidor.
         </li>
         <li>
           Con independencia de lo que elijas, el sitio carga la herramienta de medición de Google, que
-          registra una señal anónima de la visita. Esa señal <strong>no instala cookies ni te
-          identifica</strong>: sirve para estimar de forma agregada cuánta gente visita el sitio. Cuando
-          el consentimiento está denegado, los identificadores de clic publicitario se eliminan de forma
-          expresa antes de enviarla.
+          envía señales de medición incluso antes de aceptar o si rechazas. En esos casos, las señales
+          <strong>no instalan cookies ni incluyen identificadores de cookies</strong>: sirven para
+          estimaciones agregadas de visitas y conversiones. Cuando el consentimiento está denegado, los
+          identificadores de clic publicitario se eliminan de forma expresa antes de enviarlas.
         </li>
         <li>
           <strong>No hacemos publicidad personalizada ni remarketing.</strong> Los datos se usan para
@@ -59,6 +59,20 @@ const updatedAt = "5 de agosto de 2026";
         </li>
       </ul>
       <p>
+        <strong>Google es destinatario de los datos de analítica y medición</strong> enviados por su
+        etiqueta, como información sobre la visita y el navegador. La conexión con Google también
+        comunica tu dirección IP, incluso si no se usan cookies. Puedes consultar
+        <a href="https://business.safety.google/privacy/" target="_blank" rel="noopener noreferrer">cómo usa Google los datos</a>.
+      </p>
+      <p>
+        Según el aviso de Google, a partir del <strong>1 de febrero de 2027</strong>, si la propiedad de
+        Analytics está vinculada a Google Ads, las direcciones IP recogidas por la etiqueta pueden
+        cifrarse y usarse en esa cuenta de Ads para medición, según los ajustes de Ads y las señales de
+        consentimiento. En Analytics, las IP siguen sin almacenarse tras obtener la ubicación aproximada.
+        En este sitio, la señal de personalización (<code>ad_personalization</code>) permanece denegada
+        siempre: no se autoriza el uso para publicidad personalizada ni remarketing.
+      </p>
+      <p>
         Puedes cambiar de opinión cuando quieras:
         <button type="button" id="reabrir-consentimiento" class="enlace-consentimiento">
           volver a elegir sobre las cookies
@@ -67,8 +81,9 @@ const updatedAt = "5 de agosto de 2026";
       <p>
         Como en cualquier sitio web, el servidor registra de forma automática información técnica
         mínima de cada solicitud (dirección IP, fecha y hora, navegador) con fines de seguridad y
-        diagnóstico. Esta información no se utiliza para identificar a la persona usuaria ni se cruza
-        con perfiles externos. Su tratamiento se describe en la
+        diagnóstico. Estos registros del servidor son distintos de los datos que Google puede tratar
+        a través de su etiqueta. La información del registro no se utiliza para identificar a la persona
+        usuaria ni se cruza con perfiles externos. Su tratamiento se describe en la
         <a href="/privacidad">Política de privacidad</a>.
       </p>
 

@@ -8,6 +8,8 @@ const source = new URL("../src/content/episodes/", import.meta.url);
 const html = async (path) => readFile(new URL(path, dist), "utf8");
 
 const home = await html("index.html");
+assert.match(home, /id="cookie-consent"/);
+assert.match(home, /href="https:\/\/business\.safety\.google\/privacy\/"/);
 assert.match(home, /<meta property="og:image" content="https:\/\/eudemonia\.es\/og-default\.jpg"/);
 assert.ok((await stat(new URL("og-default.jpg", dist))).size > 10_000);
 
