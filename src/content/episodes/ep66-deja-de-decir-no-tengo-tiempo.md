@@ -8,6 +8,10 @@ duration: "00:26:20"
 durationSeconds: 1580
 simplecastId: "08673eb2-1267-4a3d-a243-72b05a85688a"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/7cJs1ei83uoMatl2fpodKn"
+appleUrl: "https://podcasts.apple.com/es/podcast/no-tengo-tiempo-el-tiempo-no-se-tiene-se-hace-ep66/id1652887570?i=1000799132328"
+ivooxUrl: "https://www.ivoox.com/no-tengo-tiempo-el-tiempo-no-se-tiene-audios-mp3_rf_183083335_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>El episodio de hoy abre con una escena que he recreado en la escuela de Epicteto, en Nicópolis: un discípulo le pregunta al maestro cuándo debería empezar a practicar la filosofía. Epicteto le devuelve la pregunta: ¿cuándo piensas empezar a vivir? Cuando tenga más tiempo, dice el joven. Y el maestro le hace cambiar la frase entera: no digas «no tengo tiempo»; di «lo he dado a otra cosa». La conversación no aparece así en las Disertaciones, pero la pregunta y el giro pertenecen al corazón de su escuela.</p>

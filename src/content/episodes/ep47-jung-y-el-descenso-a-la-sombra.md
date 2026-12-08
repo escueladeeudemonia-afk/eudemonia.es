@@ -6,6 +6,10 @@ episodeNumber: 47
 slug: "ep47-jung-y-el-descenso-a-la-sombra"
 simplecastId: "e857b133-d9ad-4542-b2bf-74931986a622"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/2yCJdlrUPEw0dkEh3oecRD"
+appleUrl: "https://podcasts.apple.com/es/podcast/jung-y-el-descenso-a-la-sombra-sombra-1-ep47/id1652887570?i=1000729184480"
+ivooxUrl: "https://www.ivoox.com/jung-descenso-a-sombra-sombra-audios-mp3_rf_159623415_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>En 1913, Carl Gustav Jung tenía 38 años y todo parecía encajar: una carrera brillante, una familia numerosa, el reconocimiento de sus colegas y la admiración de su maestro, Sigmund Freud.</p>

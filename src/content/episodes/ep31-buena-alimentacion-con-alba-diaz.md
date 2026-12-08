@@ -6,6 +6,10 @@ episodeNumber: 31
 slug: "ep31-buena-alimentacion-con-alba-diaz"
 simplecastId: "b56859dd-4ec2-4661-bc19-f2379d7ae6f5"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/6qW3qmWDIwhcZt5AAA7xPp"
+appleUrl: "https://podcasts.apple.com/es/podcast/buena-alimentaci%C3%B3n-con-alba-d%C3%ADaz-ep31/id1652887570?i=1000671218226"
+ivooxUrl: "https://www.ivoox.com/buena-alimentacion-alba-diaz-ep31-audios-mp3_rf_134307549_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Joe Cross es un empresario australiano que a los 40 años pesaba 140 kilos, tenía varias enfermedades autoinmunes y era dependiente de numerosos medicamentos.&nbsp;</p>

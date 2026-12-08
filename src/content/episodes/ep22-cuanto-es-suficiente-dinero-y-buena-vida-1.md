@@ -6,6 +6,10 @@ episodeNumber: 22
 slug: "ep22-cuanto-es-suficiente-dinero-y-buena-vida-1"
 simplecastId: "ea3ffeff-8656-467f-9b05-17ff32cc0c79"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/73tYLNnAbpsBkVo2DDm8Z1"
+appleUrl: "https://podcasts.apple.com/es/podcast/cu%C3%A1nto-es-suficiente-dinero-y-buena-vida-1-ep22/id1652887570?i=1000638629934"
+ivooxUrl: "https://www.ivoox.com/cuanto-es-8220suficiente-8211-dinero-buena-vida-audios-mp3_rf_121129121_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Hay dos cuestiones que afectan a todo el mundo, tanto si te interesan como si no: <strong>la salud y el dinero</strong>.</p>

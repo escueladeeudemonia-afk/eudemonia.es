@@ -6,6 +6,10 @@ episodeNumber: 19
 slug: "ep19-como-destruyen-nuestra-atencion"
 simplecastId: "2c701e0c-ce6d-413e-bd5c-c29c84339c1f"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/7bIsbfIkICisgrT35zrb2l"
+appleUrl: "https://podcasts.apple.com/es/podcast/c%C3%B3mo-destruyen-nuestra-atenci%C3%B3n-ep19/id1652887570?i=1000633021363"
+ivooxUrl: "https://www.ivoox.com/como-destruyen-nuestra-atencion-ep19-audios-mp3_rf_118584017_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Uno de los mejores y más inquietantes libros que he leído este año es <em>El valor de la atención</em>, de Johann Hari.</p>

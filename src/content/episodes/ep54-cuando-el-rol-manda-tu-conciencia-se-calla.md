@@ -6,6 +6,10 @@ episodeNumber: 54
 slug: "ep54-cuando-el-rol-manda-tu-conciencia-se-calla"
 simplecastId: "fafbc0bb-659a-45c6-9cb3-37c264c92219"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/1XOqW3Ello4yUc8TocekFB"
+appleUrl: "https://podcasts.apple.com/es/podcast/cuando-el-rol-manda-tu-conciencia-se-calla/id1652887570?i=1000745214980"
+ivooxUrl: "https://www.ivoox.com/cuando-rol-manda-tu-conciencia-se-calla-audios-mp3_rf_166767751_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Verano de 1971. Universidad de Stanford. Un sótano se convierte en cárcel. Estudiantes convertidos en presos y carceleros. Gritos. Humillación. Desconcierto. En seis días, un experimento planeado para dos semanas desvela una verdad inquietante: <strong>no hace falta maldad para causar daño. Basta con encarnar un rol… y dejar de hacerse preguntas.</strong></p>

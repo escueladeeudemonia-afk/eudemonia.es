@@ -6,6 +6,10 @@ episodeNumber: 11
 slug: "ep11-buena-vida-con-ma-jose-sanchez-yago"
 simplecastId: "c26746b6-0e43-4aeb-8426-27e55a8284fd"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/6RKnd77HHqeLGWqqaI3a0d"
+appleUrl: "https://podcasts.apple.com/es/podcast/ep11-buena-vida-con-m%C2%AA-jos%C3%A9-s%C3%A1nchez-yago/id1652887570?i=1000606517400"
+ivooxUrl: "https://www.ivoox.com/ep11-buena-vida-m-jose-sanchez-audios-mp3_rf_105423920_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Comparto conversación con esta increíble amiga con la excusa de que acaba de publicar su último libro, <em>Érase una vez una persona que quería cambiar sus hábitos.</em><br><br>Se trata de un libro muy recomendable, escrito con un estilo diferente y muy personal, que se parece a una conversación cálida y cercana con alguien familiar que te entiende y sabe de lo que habla.&nbsp;</p>

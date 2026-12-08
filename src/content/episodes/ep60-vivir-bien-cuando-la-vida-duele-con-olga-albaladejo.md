@@ -6,6 +6,10 @@ episodeNumber: 60
 slug: "ep60-vivir-bien-cuando-la-vida-duele-con-olga-albaladejo"
 simplecastId: "008ab000-e1e9-4a53-a3bc-645a8608d230"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/7koRUfTy3jINwGPaHZzx4p"
+appleUrl: "https://podcasts.apple.com/es/podcast/vivir-bien-cuando-la-vida-duele-con-olga-albaladejo-ep60/id1652887570?i=1000761403756"
+ivooxUrl: "https://www.ivoox.com/vivir-bien-cuando-vida-duele-con-olga-audios-mp3_rf_171929555_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p><strong>Nota previa:</strong></p>

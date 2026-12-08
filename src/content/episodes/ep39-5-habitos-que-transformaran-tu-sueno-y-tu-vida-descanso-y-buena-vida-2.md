@@ -6,6 +6,10 @@ episodeNumber: 39
 slug: "ep39-5-habitos-que-transformaran-tu-sueno-y-tu-vida-descanso-y-buena-vida-2"
 simplecastId: "282b1d4a-5c5d-46a5-94e5-2b0eecaf010c"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/3SBJdG6UddXeAazKkM0Lb6"
+appleUrl: "https://podcasts.apple.com/es/podcast/5-h%C3%A1bitos-que-transformar%C3%A1n-tu-sue%C3%B1o-y-tu-vida-descanso/id1652887570?i=1000686916048"
+ivooxUrl: "https://www.ivoox.com/5-habitos-transformaran-tu-sueno-tu-audios-mp3_rf_139001831_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>En este episodio de&nbsp;<strong>Eudemonía&nbsp;</strong>profundizamos en la importancia de un buen descanso y cómo puedes transformar tu calidad de vida a través de sencillos cambios en tu rutina.</p>

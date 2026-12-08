@@ -6,6 +6,10 @@ episodeNumber: 41
 slug: "ep41-cuando-compartir-el-dolor-perpetua-el-sufrimiento-la-trampa-de-la-co-rumiacion"
 simplecastId: "eb496271-d8df-4215-951d-da127e8f286b"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/7rCBWheMEAiWMYMaurPDFW"
+appleUrl: "https://podcasts.apple.com/es/podcast/cuando-compartir-el-dolor-perpet%C3%BAa-el-sufrimiento/id1652887570?i=1000696947128"
+ivooxUrl: "https://www.ivoox.com/cuando-compartir-dolor-perpetua-sufrimiento-la-audios-mp3_rf_140810206_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>¿Alguna vez has sentido que hablar de tus preocupaciones, lejos de aliviarte, te deja peor?&nbsp;</p>

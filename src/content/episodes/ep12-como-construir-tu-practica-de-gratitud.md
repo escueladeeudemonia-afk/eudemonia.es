@@ -6,6 +6,10 @@ episodeNumber: 12
 slug: "ep12-como-construir-tu-practica-de-gratitud"
 simplecastId: "79741b85-d798-4cf3-ba26-54907a40d9f1"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/4U700GyuuREBbM8cidx0Pn"
+appleUrl: "https://podcasts.apple.com/es/podcast/ep12-c%C3%B3mo-construir-tu-pr%C3%A1ctica-de-gratitud/id1652887570?i=1000609024873"
+ivooxUrl: "https://www.ivoox.com/ep12-como-construir-tu-practica-gratitud-audios-mp3_rf_106378196_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>¿Cuáles son las mejores prácticas de gratitud, aquellas que la evidencia muestra que son más eficaces? Comparto las 4 que según la evidencia científica mejor combinan eficacia y esfuerzo; te ayudarán a convertirte en alguien más agradecido y te aportarán más plenitud y bienestar. Desarrollarán tu empatía, generosidad y compasión. Personalmente, he probado las 4 y las sigo practicando.</p>

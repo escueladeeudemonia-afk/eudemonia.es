@@ -6,6 +6,10 @@ episodeNumber: 59
 slug: "ep59-la-sombra-en-el-comite-de-direccion-sombra-5"
 simplecastId: "b51de2bf-264b-46e6-a906-ac75fe2716f7"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/3xnWh9ieqoaZShNy5aSohK"
+appleUrl: "https://podcasts.apple.com/es/podcast/la-sombra-en-el-comit%C3%A9-de-direcci%C3%B3n-sombra-5-ep59/id1652887570?i=1000758103171"
+ivooxUrl: "https://www.ivoox.com/sombra-comite-direccion-sombra-audios-mp3_rf_170964910_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>En la planta 21 de un rascacielos de cristal, todo parecía bajo control. El plan estratégico con la fusión aprobado, las sonrisas medidas, el aroma a café y perfume caro.</p>

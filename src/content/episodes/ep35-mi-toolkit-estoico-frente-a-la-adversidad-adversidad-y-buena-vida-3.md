@@ -6,6 +6,10 @@ episodeNumber: 35
 slug: "ep35-mi-toolkit-estoico-frente-a-la-adversidad-adversidad-y-buena-vida-3"
 simplecastId: "fc87d2bf-345e-411e-96ae-db7558d1f1e3"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/66jCRRFx1bpYKKvjuM4JeJ"
+appleUrl: "https://podcasts.apple.com/es/podcast/mi-toolkit-estoico-frente-a-la-adversidad/id1652887570?i=1000678682065"
+ivooxUrl: "https://www.ivoox.com/mi-toolkit-estoico-frente-a-adversidad-adversidad-audios-mp3_rf_136425996_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>En este episodio de Eudemonía, comparto mi recorrido personal hacia el estoicismo, una filosofía que se ha convertido en la columna vertebral de mi vida.&nbsp;</p>

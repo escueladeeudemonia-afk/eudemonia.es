@@ -6,6 +6,10 @@ episodeNumber: 58
 slug: "ep58-libre-sin-amo-independencia-financiera-2-dinero-y-buena-vida-7"
 simplecastId: "0cd6ca1c-467c-4cfb-9537-e9965351aa87"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/2DSl0rNLYOQpK7DC9fHdhU"
+appleUrl: "https://podcasts.apple.com/es/podcast/libre-sin-amo-independencia-financiera-2-dinero-y-buena/id1652887570?i=1000755328878"
+ivooxUrl: "https://www.ivoox.com/libre-sin-amo-independencia-financiera-2-dinero-y-audios-mp3_rf_170125799_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>“Un hombre es rico en proporción al número de cosas de las que puede prescindir.” Henry David Thoreau<br><br>Sevilla, 1598. La Flota de Indias entra por el Guadalquivir y la ciudad bulle con metales, impuestos y promesas. En los libros de historia, España parece invencible. Pero en los mercados, la gente lo nota: suben los precios, bajan los sueldos, se vacían las monedas.</p>

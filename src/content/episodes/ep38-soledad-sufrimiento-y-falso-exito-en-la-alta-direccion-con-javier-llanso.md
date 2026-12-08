@@ -6,6 +6,10 @@ episodeNumber: 38
 slug: "ep38-soledad-sufrimiento-y-falso-exito-en-la-alta-direccion-con-javier-llanso"
 simplecastId: "2be2e284-f791-479f-a0cb-ea2b5e0dbb62"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/2py4rvGq4z24OQ2WmJOCG3"
+appleUrl: "https://podcasts.apple.com/es/podcast/soledad-sufrimiento-y-falso-%C3%A9xito-en-la-alta-direcci%C3%B3n/id1652887570?i=1000684004249"
+ivooxUrl: "https://www.ivoox.com/soledad-sufrimiento-falso-exito-alta-audios-mp3_rf_137769637_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Con motivo de la publicación de su libro, <em>Liderazgos Transformadores</em>, hablo con Javier, quien nos abre su corazón y comparte sobre el sufrimiento en la alta dirección, sobre la soledad, sobre vivir la vida que otros esperan de ti como un personaje que arrebata tu verdadera identidad.&nbsp;</p>

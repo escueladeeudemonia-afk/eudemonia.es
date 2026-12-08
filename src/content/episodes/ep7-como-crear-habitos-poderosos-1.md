@@ -6,6 +6,10 @@ episodeNumber: 7
 slug: "ep7-como-crear-habitos-poderosos-1"
 simplecastId: "37f8e4cc-83d3-4846-b8f1-517aa0e0dfc4"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/4QmEB7QGiO7KUnqabtG6W2"
+appleUrl: "https://podcasts.apple.com/es/podcast/ep7-c%C3%B3mo-crear-h%C3%A1bitos-poderosos-1/id1652887570?i=1000597153322"
+ivooxUrl: "https://www.ivoox.com/ep7-como-crear-habitos-poderosos-1-audios-mp3_rf_102227773_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Entre este episodio y el siguiente te doy las <strong>cuatro mega-claves prácticas</strong> para que puedas, paso a paso, empezar a crear y sostener hábitos funcionales que te permitan vivir la vida que deseas y mereces; también para que puedas eliminar aquellos hábitos disfuncionales, que te alejan de tu mejor versión.&nbsp;</p>

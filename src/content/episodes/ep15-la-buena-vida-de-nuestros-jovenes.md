@@ -6,6 +6,10 @@ episodeNumber: 15
 slug: "ep15-la-buena-vida-de-nuestros-jovenes"
 simplecastId: "244b8d8e-cc66-4812-8c4e-51feeaf09ac5"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/436RLkjrsWUVLZS0xcbX1M"
+appleUrl: "https://podcasts.apple.com/es/podcast/ep15-la-buena-vida-de-nuestros-j%C3%B3venes/id1652887570?i=1000614912075"
+ivooxUrl: "https://www.ivoox.com/ep15-la-buena-vida-nuestros-jovenes-audios-mp3_rf_109209987_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Cierro la primera temporada de Eudemonía de un modo especial.&nbsp;</p>

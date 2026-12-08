@@ -6,6 +6,10 @@ episodeNumber: 57
 slug: "ep57-el-mundo-no-esta-lleno-de-imbeciles-psicologia-social-4"
 simplecastId: "7e410ed8-9172-4e8f-a6f1-4e44109862af"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/5tDBGJdrvjguAyzgJkBGhU"
+appleUrl: "https://podcasts.apple.com/es/podcast/el-mundo-no-est%C3%A1-lleno-de-imb%C3%A9ciles-psicolog%C3%ADa-social-4-ep57/id1652887570?i=1000752000695"
+ivooxUrl: "https://www.ivoox.com/mundo-no-esta-lleno-imbeciles-psicologia-audios-mp3_rf_169249405_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Lluvia. Atasco. Un coche se te cuela. Y tu cerebro sentencia: imbécil.</p>

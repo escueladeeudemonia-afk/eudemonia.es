@@ -6,6 +6,10 @@ episodeNumber: 44
 slug: "ep44-el-secreto-mejor-guardado-para-una-vida-larga-y-plena-y-no-es-lo-que-crees"
 simplecastId: "f4d21d93-c141-4150-a7e8-d7eb2f6260d0"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/7jKTCozOLNK4rMzPsQjJ9t"
+appleUrl: "https://podcasts.apple.com/es/podcast/el-secreto-mejor-guardado-para-una-vida-larga-y/id1652887570?i=1000703527313"
+ivooxUrl: "https://www.ivoox.com/secreto-mejor-guardado-para-vida-larga-audios-mp3_rf_144963679_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>En los años 60, un pequeño pueblo de Pensilvania desconcertó a los científicos: sus habitantes, pese a fumar, beber y llevar una dieta poco saludable, apenas sufrían infartos.&nbsp;</p>

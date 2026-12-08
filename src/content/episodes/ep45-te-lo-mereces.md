@@ -6,6 +6,10 @@ episodeNumber: 45
 slug: "ep45-te-lo-mereces"
 simplecastId: "539dd459-ee66-4187-8e9e-5fc6ce69646d"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/5dOB6HdYvCOhFUjYT13WyA"
+appleUrl: "https://podcasts.apple.com/es/podcast/te-lo-mereces-ep45/id1652887570?i=1000705471676"
+ivooxUrl: "https://www.ivoox.com/te-lo-mereces-ep45-audios-mp3_rf_145855509_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Así se titula el último episodio de la tercera temporada de <em>Eudemonía</em>. Es un episodio más íntimo y también más directo. Uno que invita a detenernos un momento y observar con honestidad una idea que se ha vuelto casi invisible por lo extendida que está: <strong>la idea de que merecemos ciertas cosas</strong>.</p>

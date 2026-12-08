@@ -6,6 +6,10 @@ episodeNumber: 51
 slug: "ep51-personas-normales-decisiones-inhumanas"
 simplecastId: "e684f97c-efaf-4c2e-be22-a5e8643f4354"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/6eYayiHJTuwjS4jQoB2cS4"
+appleUrl: "https://podcasts.apple.com/es/podcast/personas-normales-decisiones-inhumanas-psicolog%C3%ADa-social/id1652887570?i=1000738931558"
+ivooxUrl: "https://www.ivoox.com/personas-normales-decisiones-inhumanas-psicologia-social-2-ep51-audios-mp3_rf_163460204_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>En la primavera de 1961, un hombre entra en una sala creyendo que participará en un estudio sobre memoria.</p>

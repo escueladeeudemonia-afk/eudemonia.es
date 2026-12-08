@@ -6,6 +6,10 @@ episodeNumber: 28
 slug: "ep28-cuales-son-realmente-tus-necesidades-dinero-y-buena-vida-3"
 simplecastId: "174680f6-9ff4-49eb-ba59-e3f49f42b5d0"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/1EUkLpiEaiZknB480IhAZy"
+appleUrl: "https://podcasts.apple.com/es/podcast/cu%C3%A1les-son-realmente-tus-necesidades-dinero-y-buena/id1652887570?i=1000649255838"
+ivooxUrl: "https://www.ivoox.com/cuales-son-realmente-tus-necesidades-dinero-y-audios-mp3_rf_125915739_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>¿Te lo has preguntado alguna vez? Quizá lo hayas hecho, quizá no.&nbsp;</p>

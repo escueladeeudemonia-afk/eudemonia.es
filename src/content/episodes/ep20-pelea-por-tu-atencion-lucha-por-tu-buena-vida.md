@@ -6,6 +6,10 @@ episodeNumber: 20
 slug: "ep20-pelea-por-tu-atencion-lucha-por-tu-buena-vida"
 simplecastId: "2109375c-ae7e-45c8-ba18-79df4cfb9914"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/0UjCAr2aEbMYZDQrg13V5t"
+appleUrl: "https://podcasts.apple.com/es/podcast/pelea-por-tu-atenci%C3%B3n-lucha-por-tu-buena-vida-ep20/id1652887570?i=1000634840262"
+ivooxUrl: "https://www.ivoox.com/pelea-tu-atencion-lucha-tu-buena-audios-mp3_rf_119512678_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>En el episodio anterior compartí cómo nuestra atención está siendo destruida, robada, por el desarrollo intrusivo y falto de ética de las tecnologías con las que convivimos en lo más cotidiano, principalmente por los dispositivos móviles.&nbsp;</p>

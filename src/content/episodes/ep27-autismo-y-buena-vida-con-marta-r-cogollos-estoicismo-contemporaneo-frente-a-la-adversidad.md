@@ -6,6 +6,10 @@ episodeNumber: 27
 slug: "ep27-autismo-y-buena-vida-con-marta-r-cogollos-estoicismo-contemporaneo-frente-a-la-adversidad"
 simplecastId: "d042e238-1a0e-41ab-a65b-9c4288fb20d4"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/0IUgdZ8elr4itRdyngtdw4"
+appleUrl: "https://podcasts.apple.com/es/podcast/autismo-y-buena-vida-con-marta-r-cogollos-estoicismo/id1652887570?i=1000647462375"
+ivooxUrl: "https://www.ivoox.com/autismo-buena-vida-marta-r-cogollos-audios-mp3_rf_125079864_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p><em>En un lejano valle, crecían juntos un robusto roble y un esbelto sauce. El roble, orgulloso de su fuerza y resistencia, a menudo se jactaba de su capacidad para soportar las más fuertes tormentas sin doblarse. Por otro lado, el sauce, más suave y flexible, no dejaba de inclinarse con la fuerza del viento.</em></p>

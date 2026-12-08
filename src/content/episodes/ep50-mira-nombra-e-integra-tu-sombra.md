@@ -6,6 +6,10 @@ episodeNumber: 50
 slug: "ep50-mira-nombra-e-integra-tu-sombra"
 simplecastId: "9fee736d-8564-4156-b139-b4e114ae6f2c"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/4QcM973UNLHGsQNliSujH3"
+appleUrl: "https://podcasts.apple.com/es/podcast/mira-nombra-e-integra-tu-sombra-sombra-2-ep50/id1652887570?i=1000736811924"
+ivooxUrl: "https://www.ivoox.com/mira-nombra-e-integra-tu-sombra-sombra-2-audios-mp3_rf_162671070_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Edmund Hillary y Tenzing Norgay conquistaron el Everest en 1953. Pero lo hicieron atravesando la “zona de la muerte”, donde no hay margen para fingir. Allí, Hillary tuvo que aceptar su propia sombra, <strong>el orgullo</strong>, para salvar la vida.</p>

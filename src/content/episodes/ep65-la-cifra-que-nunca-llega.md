@@ -8,6 +8,10 @@ duration: "00:20:23"
 durationSeconds: 1223
 simplecastId: "b248e6e8-3da1-4e34-99ea-65c1ebb91fb4"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/1a1sj5X9f4gAPLA0XRhb8c"
+appleUrl: "https://podcasts.apple.com/es/podcast/la-cifra-que-nunca-llega-tranquilidad-financiera-sin/id1652887570?i=1000796392106"
+ivooxUrl: "https://www.ivoox.com/cifra-nunca-llega-tranquilidad-financiera-sin-audios-mp3_rf_182220272_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Hay una forma muy razonable de aplazar tu vida: ponerle una cifra.</p>

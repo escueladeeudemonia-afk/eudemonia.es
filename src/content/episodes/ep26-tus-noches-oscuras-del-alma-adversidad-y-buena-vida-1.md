@@ -6,6 +6,10 @@ episodeNumber: 26
 slug: "ep26-tus-noches-oscuras-del-alma-adversidad-y-buena-vida-1"
 simplecastId: "4d5a7112-b199-4229-865d-f29b8bbca5fe"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/1nEqxCwDkZlihXTwDYb3D9"
+appleUrl: "https://podcasts.apple.com/es/podcast/tus-noches-oscuras-del-alma-adversidad-y-buena-vida-1-ep26/id1652887570?i=1000645380481"
+ivooxUrl: "https://www.ivoox.com/tus-noches-oscuras-del-alma-adversidad-y-audios-mp3_rf_124314687_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Nueva serie en mi programa&nbsp;<strong>Eudemonía</strong>.&nbsp;</p>

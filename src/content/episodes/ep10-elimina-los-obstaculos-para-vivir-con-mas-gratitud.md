@@ -6,6 +6,10 @@ episodeNumber: 10
 slug: "ep10-elimina-los-obstaculos-para-vivir-con-mas-gratitud"
 simplecastId: "8d82ac0b-2fe7-429c-bd8f-061938861cd3"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/6LcNAR0uNIbdHHR9BwVq7t"
+appleUrl: "https://podcasts.apple.com/es/podcast/ep10-elimina-los-obst%C3%A1culos-para-vivir-con-m%C3%A1s-gratitud/id1652887570?i=1000604213179"
+ivooxUrl: "https://www.ivoox.com/ep10-elimina-obstaculos-para-vivir-con-audios-mp3_rf_104610825_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Un genio como Albert Einstein reconocía que necesitaba recordarse a sí mismo cientos de veces al día que su vida era mejor gracias a muchas personas.&nbsp;</p>

@@ -6,6 +6,10 @@ episodeNumber: 48
 slug: "ep48-el-yo-social-los-hilos-invisibles-que-guian-tus-decisiones-psicologia-social-1"
 simplecastId: "c113ce0d-856e-4ef6-bf88-30e03964806c"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/54j2zPQbFDwpR5drOzZU0Q"
+appleUrl: "https://podcasts.apple.com/es/podcast/el-yo-social-los-hilos-invisibles-que-gu%C3%ADan-tus/id1652887570?i=1000731874749"
+ivooxUrl: "https://www.ivoox.com/yo-social-los-hilos-invisibles-guian-audios-mp3_rf_160736935_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>En 1898, un psicólogo solitario observaba una carrera de bicicletas.</p>

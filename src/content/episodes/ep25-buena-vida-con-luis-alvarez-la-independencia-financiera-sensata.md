@@ -6,6 +6,10 @@ episodeNumber: 25
 slug: "ep25-buena-vida-con-luis-alvarez-la-independencia-financiera-sensata"
 simplecastId: "538f213e-4f9a-4c25-8743-5e1adc3cdd43"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/6qDMOnA5R3W2eeEbMC8mTp"
+appleUrl: "https://podcasts.apple.com/es/podcast/buena-vida-con-luis-%C3%A1lvarez-la-independencia-financiera/id1652887570?i=1000643449897"
+ivooxUrl: "https://www.ivoox.com/buena-vida-luis-alvarez-la-independencia-financiera-audios-mp3_rf_123379459_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Luis Álvarez es IF, independiente financieramente. Dejó su empleo hace 2 años y desde entonces no trabaja por dinero. No cambia su tiempo por conseguir ingresos. Vive de rentas.&nbsp;</p>

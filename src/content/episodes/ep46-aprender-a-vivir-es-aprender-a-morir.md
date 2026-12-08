@@ -6,6 +6,10 @@ episodeNumber: 46
 slug: "ep46-aprender-a-vivir-es-aprender-a-morir"
 simplecastId: "8e13fdc9-fd54-4fe3-a8f2-583c7cc4425c"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/3Q6B67w7CbnX5ZSAnjRPOX"
+appleUrl: "https://podcasts.apple.com/es/podcast/aprender-a-vivir-es-aprender-a-morir-ep46/id1652887570?i=1000726811803"
+ivooxUrl: "https://www.ivoox.com/aprender-a-vivir-es-aprender-a-morir-ep46-audios-mp3_rf_157817603_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>En este episodio de <em>Eudemonía</em> te invito a una reflexión serena y profundamente humana: cómo vivir sabiendo que vamos a morir.</p>

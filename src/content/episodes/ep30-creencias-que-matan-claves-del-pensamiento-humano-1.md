@@ -6,6 +6,10 @@ episodeNumber: 30
 slug: "ep30-creencias-que-matan-claves-del-pensamiento-humano-1"
 simplecastId: "c2048eaa-5764-40c4-bf4f-f2f54e35e158"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/6yxaVG8BhAmQAqkL55NH7D"
+appleUrl: "https://podcasts.apple.com/es/podcast/creencias-que-matan-claves-del-pensamiento-humano-1-ep30/id1652887570?i=1000669560643"
+ivooxUrl: "https://www.ivoox.com/creencias-matan-claves-del-pensamiento-humano-1-audios-mp3_rf_133814973_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>En este fascinante episodio, compartimos la impactante historia de Ignaz Semmelweis, un médico que en la Viena del siglo XIX desafió las creencias establecidas y descubrió la conexión entre la higiene y la mortalidad en los hospitales.&nbsp;</p>

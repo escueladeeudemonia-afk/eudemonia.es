@@ -8,6 +8,10 @@ duration: "00:30:01"
 durationSeconds: 1801
 simplecastId: "e7ed4066-7624-4456-8d07-1ab031a20d61"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/1zt5olRKim2Hhoo9XNM6qk"
+appleUrl: "https://podcasts.apple.com/es/podcast/cuando-el-personaje-se-te-queda-pegado-psicolog%C3%ADa/id1652887570?i=1000792471528"
+ivooxUrl: "https://www.ivoox.com/cuando-personaje-se-te-queda-pegado-psicologia-audios-mp3_rf_181483090_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Hay días en que haces todo lo que se espera de ti: diriges la reunión, mantienes el tono, resuelves. Y, cuando por fin te quedas a solas, notas que llevas horas funcionando sin sentirte del todo presente.</p>

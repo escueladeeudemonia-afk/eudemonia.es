@@ -6,6 +6,10 @@ episodeNumber: 55
 slug: "ep55-los-enemigos-de-tu-libertad-dinero-y-buena-vida-6"
 simplecastId: "0a93add4-0c8c-4864-a627-496bf2547f09"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/0griiaGyzg9h2ekLOOWDOc"
+appleUrl: "https://podcasts.apple.com/es/podcast/los-enemigos-de-tu-libertad-dinero-y-buena-vida-6-ep55/id1652887570?i=1000747260387"
+ivooxUrl: "https://www.ivoox.com/enemigos-tu-libertad-dinero-buena-audios-mp3_rf_167581813_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p><strong>AVISO</strong>: Este episodio no es para cualquiera. Tiene un estilo más crítico y contundente de lo habitual. Es deliberado para despertar conciencias. Si tu conciencia ya está despierta, o prefieres que siga dormida, es mejor que no lo escuches.</p>

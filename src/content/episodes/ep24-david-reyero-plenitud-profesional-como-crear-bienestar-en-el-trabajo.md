@@ -6,6 +6,10 @@ episodeNumber: 24
 slug: "ep24-david-reyero-plenitud-profesional-como-crear-bienestar-en-el-trabajo"
 simplecastId: "952d3298-9e39-4cc8-a2b0-7b33cf6063f5"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/6pYlr2iKx1ViuIW0qRoxo3"
+appleUrl: "https://podcasts.apple.com/es/podcast/david-reyero-plenitud-profesional-c%C3%B3mo-crear-bienestar/id1652887570?i=1000641633173"
+ivooxUrl: "https://www.ivoox.com/david-reyero-plenitud-profesional-como-crear-bienestar-en-audios-mp3_rf_122581511_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Comparto conversación con mi amigo David Reyero, a quien conozco desde mediados de los años 90.&nbsp;</p>
