@@ -80,23 +80,23 @@ const dateFmt = new Intl.DateTimeFormat("es-ES", { timeZone: "Europe/Madrid", da
     ) : null}
 
     {/* Enlaces a plataformas */}
-    {(data.spotifyEmbedUrl || data.appleUrl || data.youtubeUrl || data.ivooxUrl) && (
-      <div class="mb-10 flex flex-wrap gap-2 text-sm">
-        <span class="text-[var(--color-muted)] mr-2 self-center">Escucha también en</span>
-        {data.spotifyEmbedUrl && (
-          <a href={data.spotifyEmbedUrl} class="rounded-full border border-black/10 bg-white px-3.5 py-1 no-underline text-[var(--color-tinta)] hover:border-[var(--color-granate)]/30 hover:text-[var(--color-granate)] transition-colors">Spotify</a>
-        )}
-        {data.appleUrl && (
-          <a href={data.appleUrl} class="rounded-full border border-black/10 bg-white px-3.5 py-1 no-underline text-[var(--color-tinta)] hover:border-[var(--color-granate)]/30 hover:text-[var(--color-granate)] transition-colors">Apple Podcasts</a>
-        )}
-        {data.ivooxUrl && (
-          <a href={data.ivooxUrl} class="rounded-full border border-black/10 bg-white px-3.5 py-1 no-underline text-[var(--color-tinta)] hover:border-[var(--color-granate)]/30 hover:text-[var(--color-granate)] transition-colors">Ivoox</a>
-        )}
-        {data.youtubeUrl && (
-          <a href={data.youtubeUrl} class="rounded-full border border-black/10 bg-white px-3.5 py-1 no-underline text-[var(--color-tinta)] hover:border-[var(--color-granate)]/30 hover:text-[var(--color-granate)] transition-colors">YouTube</a>
-        )}
-      </div>
-    )}
+    {(() => {
+      const plataformas = [
+        { nombre: "Spotify", url: data.spotifyUrl ?? data.spotifyEmbedUrl },
+        { nombre: "Apple Podcasts", url: data.appleUrl },
+        { nombre: "iVoox", url: data.ivooxUrl },
+        { nombre: "Amazon Music", url: data.amazonUrl },
+        { nombre: "YouTube", url: data.youtubeUrl },
+      ].filter((p) => p.url);
+      return plataformas.length > 0 && (
+        <div class="mb-10 flex flex-wrap gap-2 text-sm">
+          <span class="text-[var(--color-muted)] mr-2 self-center">Escucha también en</span>
+          {plataformas.map((p) => (
+            <a href={p.url} target="_blank" rel="noopener" class="rounded-full border border-black/10 bg-white px-3.5 py-1 no-underline text-[var(--color-tinta)] hover:border-[var(--color-granate)]/30 hover:text-[var(--color-granate)] transition-colors">{p.nombre}</a>
+          ))}
+        </div>
+      );
+    })()}
 
     {/* Cuerpo del episodio (markdown) */}
     <div data-preview-body class="prose-eudemonia">

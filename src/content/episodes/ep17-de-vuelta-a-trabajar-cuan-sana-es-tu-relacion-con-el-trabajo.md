@@ -6,6 +6,10 @@ episodeNumber: 17
 slug: "ep17-de-vuelta-a-trabajar-cuan-sana-es-tu-relacion-con-el-trabajo"
 simplecastId: "7d703f07-5af9-430e-b43b-9314808b7cfb"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/318nUp5y0ueAKA7xNfG1Iv"
+appleUrl: "https://podcasts.apple.com/es/podcast/de-vuelta-a-trabajar-cu%C3%A1n-sana-es-tu-relaci%C3%B3n/id1652887570?i=1000629703417"
+ivooxUrl: "https://www.ivoox.com/de-vuelta-a-trabajar-cuan-sana-es-tu-audios-mp3_rf_116890044_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Bienvenidos a nuestra segunda temporada de Eudemonía.</p>

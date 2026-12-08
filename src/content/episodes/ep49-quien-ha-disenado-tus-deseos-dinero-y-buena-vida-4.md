@@ -6,6 +6,10 @@ episodeNumber: 49
 slug: "ep49-quien-ha-disenado-tus-deseos-dinero-y-buena-vida-4"
 simplecastId: "18ec0b7c-3c6c-4566-a61c-5c00c10b278e"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/4HLtuvSSZcA9PWWTyOKVTV"
+appleUrl: "https://podcasts.apple.com/es/podcast/qui%C3%A9n-ha-dise%C3%B1ado-tus-deseos-dinero-y-buena-vida-4-ep49/id1652887570?i=1000734126609"
+ivooxUrl: "https://www.ivoox.com/quien-ha-disenado-tus-deseos-dinero-buena-audios-mp3_rf_161566812_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Vivimos rodeados de estímulos que nos dicen que nos falta algo:<br>Un nuevo gadget, una inversión más, una experiencia que aún no has vivido.</p>

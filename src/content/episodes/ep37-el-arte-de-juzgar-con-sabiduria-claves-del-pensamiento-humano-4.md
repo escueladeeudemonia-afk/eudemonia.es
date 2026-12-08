@@ -6,6 +6,10 @@ episodeNumber: 37
 slug: "ep37-el-arte-de-juzgar-con-sabiduria-claves-del-pensamiento-humano-4"
 simplecastId: "e5ed9c5f-3838-486d-a5cf-15a696bc5032"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/1LqdY8jmuFs0dDGOHmX2cH"
+appleUrl: "https://podcasts.apple.com/es/podcast/el-arte-de-juzgar-con-sabidur%C3%ADa-claves-del/id1652887570?i=1000682065757"
+ivooxUrl: "https://www.ivoox.com/arte-juzgar-sabiduria-claves-del-audios-mp3_rf_137314223_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>En este episodio de Eudemonía, profundizo en la psicología detrás de nuestros juicios sociales; y cómo, sin darte cuenta, puedes caer en dos extremos peligrosos:&nbsp;</p>

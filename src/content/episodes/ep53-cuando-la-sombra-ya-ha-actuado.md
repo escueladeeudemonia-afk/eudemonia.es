@@ -6,6 +6,10 @@ episodeNumber: 53
 slug: "ep53-cuando-la-sombra-ya-ha-actuado"
 simplecastId: "d3f1a5b1-8dd8-4e01-bdee-73475553c3a4"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/6KfOhTNIsKOONAF9zf2hTk"
+appleUrl: "https://podcasts.apple.com/es/podcast/cuando-la-sombra-ya-ha-actuado-sombra-3-ep53/id1652887570?i=1000743118517"
+ivooxUrl: "https://www.ivoox.com/cuando-sombra-ya-ha-actuado-sombra-3-audios-mp3_rf_165383534_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Hay momentos en los que no hay “deshacer”.<br>Ni árbitro que anule la jugada,<br>ni borrador que elimine lo que has dicho,<br>ni excusa que tape lo que has hecho.</p>

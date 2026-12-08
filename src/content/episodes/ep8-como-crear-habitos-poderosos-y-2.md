@@ -6,6 +6,10 @@ episodeNumber: 8
 slug: "ep8-como-crear-habitos-poderosos-y-2"
 simplecastId: "5fa8ed19-0009-4152-9e25-06f331fe9399"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/0FpuesTzPCwwZ6FxPN6kut"
+appleUrl: "https://podcasts.apple.com/es/podcast/ep8-c%C3%B3mo-crear-h%C3%A1bitos-poderosos-y-2/id1652887570?i=1000599630174"
+ivooxUrl: "https://www.ivoox.com/ep8-como-crear-habitos-poderosos-y-2-audios-mp3_rf_103115205_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>¿Conoces la regla de que se requieren 21 días de repetición para crear un hábito nuevo? Pues no sé si ya lo sabes, pero es un mito. No está respaldado por la ciencia. En este episodio te cuento de dónde viene y cómo se creó este mito (¡me encanta desmontar estos mitos! 😊).&nbsp;</p>

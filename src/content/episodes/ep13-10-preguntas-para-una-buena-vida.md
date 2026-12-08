@@ -6,6 +6,10 @@ episodeNumber: 13
 slug: "ep13-10-preguntas-para-una-buena-vida"
 simplecastId: "b280bb2f-afa9-44bb-ae16-ad61b0328fa3"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/3PcP9tWTzHgSwhadTIECFi"
+appleUrl: "https://podcasts.apple.com/es/podcast/ep13-10-preguntas-para-una-buena-vida/id1652887570?i=1000611149350"
+ivooxUrl: "https://www.ivoox.com/ep13-10-preguntas-para-buena-vida-audios-mp3_rf_107182926_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Con la edad, o quizá sea con la madurez, uno aprende que <strong>en la vida es más importante hacerse buenas preguntas que tener muchas respuestas</strong>. La pregunta adecuada en el momento adecuado puede cambiarlo todo&nbsp;</p>

@@ -6,6 +6,10 @@ episodeNumber: 61
 slug: "ep61-la-sombra-que-gobierna-el-mundo-sombra-6"
 simplecastId: "3a1451fa-9c48-419f-b0d2-e7af53ae8461"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/1vvzEsoN3hDzat22t4p6d9"
+appleUrl: "https://podcasts.apple.com/es/podcast/la-sombra-que-gobierna-el-mundo-sombra-6-ep61/id1652887570?i=1000764583277"
+ivooxUrl: "https://www.ivoox.com/sombra-gobierna-mundo-sombra-6-audios-mp3_rf_172839842_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Hace meses emprendimos juntos un viaje sonoro hacia un territorio incómodo pero esencial: la sombra.</p>

@@ -6,6 +6,10 @@ episodeNumber: 32
 slug: "ep32-el-estoicismo-frente-a-la-adversidad-adversidad-y-buena-vida-2"
 simplecastId: "248f4737-8d6f-4390-8038-de6078b44169"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/3KdDsdK2aAyRI5be19S3kB"
+appleUrl: "https://podcasts.apple.com/es/podcast/el-estoicismo-frente-a-la-adversidad-adversidad/id1652887570?i=1000673086759"
+ivooxUrl: "https://www.ivoox.com/estoicismo-frente-a-adversidad-adversidad-y-audios-mp3_rf_134843269_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>En este episodio de Eudemonía, exploramos cómo el Estoicismo, con su enfoque práctico y resiliente, ofrece una poderosa estrategia para enfrentar la adversidad.&nbsp;</p>

@@ -16,6 +16,8 @@ const episodes = defineCollection({
       audioUrl: z.string().url().optional(),
       simplecastId: z.string().optional(),
       spotifyEmbedUrl: z.string().url().optional(),
+      spotifyUrl: z.string().url().optional(),
+      amazonUrl: z.string().url().optional(),
       appleUrl: z.string().url().optional(),
       youtubeUrl: z.string().url().optional(),
       ivooxUrl: z.string().url().optional(),

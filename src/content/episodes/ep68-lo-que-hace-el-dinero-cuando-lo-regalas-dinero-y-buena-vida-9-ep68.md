@@ -9,6 +9,10 @@ draft: false
 episodeNumber: 68
 simplecastId: 0251cbaf-022b-45e8-97b6-08772f836f01
 editorialVersion: 455668f2afccdacac1eb3e6052ba6ece806c2b25dc2dbc565ab285909b3716be
+spotifyUrl: "https://open.spotify.com/episode/605F3KX2QJ18o63lqEkIw9"
+appleUrl: "https://podcasts.apple.com/es/podcast/lo-que-hace-el-dinero-cuando-lo-regalas-dinero-y/id1652887570?i=1000805014477"
+ivooxUrl: "https://www.ivoox.com/lo-hace-dinero-cuando-lo-regalas-audios-mp3_rf_184632843_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <div data-editorial-revision="455668f2afccdacac1eb3e6052ba6ece806c2b25dc2dbc565ab285909b3716be">

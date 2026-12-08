@@ -8,6 +8,10 @@ duration: "00:30:26"
 durationSeconds: 1826
 simplecastId: "2093af43-c668-4a91-b15d-76df8b47ac86"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/2H9FnBkQXlAnfaRNWeKW6t"
+appleUrl: "https://podcasts.apple.com/es/podcast/tribus-nosotros-y-ellos-psicolog%C3%ADa-social-6-ep67/id1652887570?i=1000801982352"
+ivooxUrl: "https://www.ivoox.com/tribus-nosotros-ellos-psicologia-social-6-ep67-audios-mp3_rf_183826032_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Henri Tajfel pasó cinco años en campos de prisioneros de guerra ocultando la parte de su identidad que podía condenarlo: era soldado del ejército francés, pero también judío y polaco. Al volver, descubrió que casi toda su familia y sus amigos habían sido asesinados. Y dedicó el resto de su vida a una pregunta inquietante: ¿Qué es lo mínimo que hace falta para que tratemos mejor a los nuestros que a los otros?</p>

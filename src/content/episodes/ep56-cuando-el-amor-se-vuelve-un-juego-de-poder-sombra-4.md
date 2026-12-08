@@ -6,6 +6,10 @@ episodeNumber: 56
 slug: "ep56-cuando-el-amor-se-vuelve-un-juego-de-poder-sombra-4"
 simplecastId: "5d5a4527-c775-4db0-a3f0-547e46327826"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/46xK7nhp1g6hpI7JPQ5rJw"
+appleUrl: "https://podcasts.apple.com/es/podcast/cuando-el-amor-se-vuelve-un-juego-de-poder-sombra-4-ep56/id1652887570?i=1000749775217"
+ivooxUrl: "https://www.ivoox.com/cuando-amor-se-vuelve-juego-de-audios-mp3_rf_168402400_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>¿Dónde termina el cuidado y empieza el control?</p>

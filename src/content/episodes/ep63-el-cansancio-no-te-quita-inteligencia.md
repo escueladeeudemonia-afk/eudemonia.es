@@ -8,6 +8,10 @@ duration: "00:34:50"
 durationSeconds: 2090
 simplecastId: "129c327f-ca4c-4e64-996c-e0a6bfc83a4e"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/7HWuC0f0IWOkkhTcob2U7y"
+appleUrl: "https://podcasts.apple.com/es/podcast/el-ceo-bajo-presi%C3%B3n-cuando-no-decides-t%C3%BA-decide-tu/id1652887570?i=1000789644941"
+ivooxUrl: "https://www.ivoox.com/ceo-bajo-presion-cuando-no-decides-tu-audios-mp3_rf_180560820_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>En agosto de 1949, dieciséis hombres quedaron atrapados por un incendio en un cañón de Montana. Su capataz hizo dos cosas que les habrían salvado: les gritó que soltaran las herramientas y encendió un fuego delante de él para quedarse dentro de la zona ya quemada. Nadie entró con él. Murieron trece, y al día siguiente a varios los encontraron con las herramientas todavía a su lado.</p>

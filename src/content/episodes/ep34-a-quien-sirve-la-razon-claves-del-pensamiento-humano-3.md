@@ -6,6 +6,10 @@ episodeNumber: 34
 slug: "ep34-a-quien-sirve-la-razon-claves-del-pensamiento-humano-3"
 simplecastId: "28fcd2fa-eb7f-471f-b226-01ef5b298ea7"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/4kduGmUndQLcXAGaUT1d6y"
+appleUrl: "https://podcasts.apple.com/es/podcast/a-qui%C3%A9n-sirve-la-raz%C3%B3n-claves-del-pensamiento-humano-3-ep34/id1652887570?i=1000677030037"
+ivooxUrl: "https://www.ivoox.com/a-quien-sirve-razon-claves-del-pensamiento-audios-mp3_rf_135933516_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>En este episodio de Eudemonía exploramos cómo nuestra capacidad de razonar está intrínsecamente vinculada a nuestra naturaleza social, algo que ya intuía Sócrates y que hoy en día confirman investigaciones científicas contemporáneas.&nbsp;</p>

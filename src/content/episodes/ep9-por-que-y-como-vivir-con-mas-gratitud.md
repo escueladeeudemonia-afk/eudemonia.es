@@ -6,6 +6,10 @@ episodeNumber: 9
 slug: "ep9-por-que-y-como-vivir-con-mas-gratitud"
 simplecastId: "cfbdf228-2515-4523-a8ab-aedb7f395e95"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/6ttMZnq1UaPGDH1pt5T7l5"
+appleUrl: "https://podcasts.apple.com/es/podcast/ep9-por-qu%C3%A9-y-c%C3%B3mo-vivir-con-m%C3%A1s-gratitud/id1652887570?i=1000601965406"
+ivooxUrl: "https://www.ivoox.com/ep9-por-como-vivir-con-audios-mp3_rf_103751324_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>La gratitud es uno de los conceptos psicológicos más increíbles. Es una actitud, pero también es una emoción, y un estado de ánimo, agradecido; y una virtud o cualidad moral. También es un hábito, uno de los más beneficiosos que puedes adquirir; pero es también una razón o motivo para la acción; también es considerada como un rasgo de personalidad, una respuesta adaptativa, la de agradecimiento; y hasta un modo de vivir. Sin duda, la gratitud es uno de los pasos más poderosos y a la vez sencillos hacia la felicidad, hacia una buena vida.</p>

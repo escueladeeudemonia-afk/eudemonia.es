@@ -6,6 +6,10 @@ episodeNumber: 5
 slug: "ep5-crea-habitos-forja-tu-caracter"
 simplecastId: "f0ff2617-b9c7-4573-a24e-21635f53c897"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/4k6VWqoaQ7BH4OzajgAEMV"
+appleUrl: "https://podcasts.apple.com/es/podcast/ep5-crea-h%C3%A1bitos-forja-tu-car%C3%A1cter/id1652887570?i=1000591680981"
+ivooxUrl: "https://www.ivoox.com/ep5-crea-habitos-forja-tu-caracter-audios-mp3_rf_100681944_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>«Siembra un pensamiento y cosecharás una acción. Siembra una acción y cosecharás un hábito. Siembra un hábito y cosecharás tu carácter. Siembra tu carácter y cosecharás tu destino.» <em>Charles Reade</em>, escritor británico del siglo XIX.</p>

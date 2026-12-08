@@ -6,6 +6,10 @@ episodeNumber: 23
 slug: "ep23-el-dinero-en-el-estoicismo-dinero-y-buena-vida-2"
 simplecastId: "7d0ee0f6-982d-439d-be82-d1c16b813ee6"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/6LaehRFxb2pwuVcnPp5Q8N"
+appleUrl: "https://podcasts.apple.com/es/podcast/el-dinero-en-el-estoicismo-dinero-y-buena-vida-2-ep23/id1652887570?i=1000640054595"
+ivooxUrl: "https://www.ivoox.com/dinero-estoicismo-8211-dinero-y-audios-mp3_rf_121843673_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <h4>Si te interesa el Estoicismo, puedes escuchar también: <br><a href="https://escueladeeudemonia.com/estoicismo/">7 claves del Estoicismo para una buena vida</a></h4>

@@ -6,6 +6,10 @@ episodeNumber: 6
 slug: "ep6-buena-vida-con-enrique-simo"
 simplecastId: "09502496-ca7a-4649-80bd-c671cf9a8732"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/70Pd8C4jEUWIjDhxE8Gpcm"
+appleUrl: "https://podcasts.apple.com/es/podcast/ep6-buena-vida-con-enrique-sim%C3%B3/id1652887570?i=1000594453231"
+ivooxUrl: "https://www.ivoox.com/ep6-buena-vida-enrique-simo-audios-mp3_rf_101473643_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Estreno un nuevo formato en el programa. Se trata de la entrevista. Tengo la intención de entrevistar a personas interesantes, reflexivas… personas que admiro, sobre todo porque en su vida cotidiana son congruentes con lo que predican y porque son personas de las que se puede aprender mucho. Me gustaría que, en esencia, compartan aquí lo que para ellas es una buena vida.&nbsp;</p>

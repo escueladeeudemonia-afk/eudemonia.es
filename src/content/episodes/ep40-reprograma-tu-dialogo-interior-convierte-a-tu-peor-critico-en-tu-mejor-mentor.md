@@ -6,6 +6,10 @@ episodeNumber: 40
 slug: "ep40-reprograma-tu-dialogo-interior-convierte-a-tu-peor-critico-en-tu-mejor-mentor"
 simplecastId: "58997e25-2f00-4719-ba80-3d6be6c1fc5b"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/0BvpYkMxWQ1wW7B6Ps1a77"
+appleUrl: "https://podcasts.apple.com/es/podcast/reprograma-tu-di%C3%A1logo-interior-convierte-a-tu-peor/id1652887570?i=1000692382902"
+ivooxUrl: "https://www.ivoox.com/reprograma-tu-dialogo-interior-convierte-a-tu-peor-audios-mp3_rf_139879345_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>La cháchara interna es esa voz incesante en tu mente que parece no descansar nunca.&nbsp;</p>

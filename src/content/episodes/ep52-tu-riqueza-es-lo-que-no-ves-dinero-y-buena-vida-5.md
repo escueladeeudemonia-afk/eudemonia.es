@@ -6,6 +6,10 @@ episodeNumber: 52
 slug: "ep52-tu-riqueza-es-lo-que-no-ves-dinero-y-buena-vida-5"
 simplecastId: "507da356-e259-45fa-ad4c-0d04055034cb"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/6abG7B5oWv4xccTkzLXjxN"
+appleUrl: "https://podcasts.apple.com/es/podcast/tu-riqueza-es-lo-que-no-ves-dinero-y-buena-vida-5-ep52/id1652887570?i=1000741274642"
+ivooxUrl: "https://www.ivoox.com/tu-riqueza-es-lo-no-ves-dinero-audios-mp3_rf_164270527_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p><em>“La riqueza es lo que no ves. Es el coche que no compras, el viaje del que no presumes, el dinero que acumula libertad en silencio.”</em></p>

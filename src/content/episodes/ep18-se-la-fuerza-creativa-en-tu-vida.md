@@ -6,6 +6,10 @@ episodeNumber: 18
 slug: "ep18-se-la-fuerza-creativa-en-tu-vida"
 simplecastId: "4f615b91-a7e5-47f4-9bea-6da84370979c"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/5UJJcZjm6iqVAPelEzvxin"
+appleUrl: "https://podcasts.apple.com/es/podcast/s%C3%A9-la-fuerza-creativa-en-tu-vida-ep18/id1652887570?i=1000631325375"
+ivooxUrl: "https://www.ivoox.com/se-fuerza-creativa-tu-vida-audios-mp3_rf_117779939_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>¿Qué puedes hacer para tomar las riendas de tu vida?&nbsp;</p>

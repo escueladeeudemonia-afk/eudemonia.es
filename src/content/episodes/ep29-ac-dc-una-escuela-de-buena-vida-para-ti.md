@@ -6,6 +6,10 @@ episodeNumber: 29
 slug: "ep29-ac-dc-una-escuela-de-buena-vida-para-ti"
 simplecastId: "00cfc029-76c9-4749-bd69-3c694f2e0ada"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/5k8o1r5FJdnj0x3wMDxlOY"
+appleUrl: "https://podcasts.apple.com/es/podcast/ac-dc-una-escuela-de-buena-vida-para-ti-ep29/id1652887570?i=1000650890538"
+ivooxUrl: "https://www.ivoox.com/ac-dc-una-escuela-buena-vida-para-ti-audios-mp3_rf_126715472_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>¿Qué es una buena vida? Pregunta muy personal, difícil de responder.</p>

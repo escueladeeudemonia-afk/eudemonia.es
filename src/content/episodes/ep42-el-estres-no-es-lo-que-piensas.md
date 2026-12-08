@@ -6,6 +6,10 @@ episodeNumber: 42
 slug: "ep42-el-estres-no-es-lo-que-piensas"
 simplecastId: "d6bd1659-9b8d-49d4-ab09-c9ff9c7f4d98"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/2wbmqr1fjz0SLAJ7AwN9Dl"
+appleUrl: "https://podcasts.apple.com/es/podcast/el-estr%C3%A9s-no-es-lo-que-piensas-ep42/id1652887570?i=1000699242489"
+ivooxUrl: "https://www.ivoox.com/estres-no-es-lo-piensas-ep42-audios-mp3_rf_141649358_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Nos han hecho creer que el estrés es inevitable, que forma parte del éxito y que la clave está en <strong>«aprender a gestionarlo mejor»</strong>.&nbsp;</p>

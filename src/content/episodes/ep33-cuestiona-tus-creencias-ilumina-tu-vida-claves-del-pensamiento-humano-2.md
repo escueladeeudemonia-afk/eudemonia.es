@@ -6,6 +6,10 @@ episodeNumber: 33
 slug: "ep33-cuestiona-tus-creencias-ilumina-tu-vida-claves-del-pensamiento-humano-2"
 simplecastId: "8e86c008-50d6-4335-853d-2cbebdc0a9db"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/4vbsiSMvIGUoxgwWPUUJ8b"
+appleUrl: "https://podcasts.apple.com/es/podcast/cuestiona-tus-creencias-ilumina-tu-vida-claves-del/id1652887570?i=1000674933168"
+ivooxUrl: "https://www.ivoox.com/cuestiona-tus-creencias-ilumina-tu-vida-claves-del-audios-mp3_rf_135362767_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>¿Por qué nos cuesta tanto cambiar de opinión, incluso cuando las evidencias son abrumadoras?&nbsp;</p>

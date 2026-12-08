@@ -6,6 +6,10 @@ episodeNumber: 21
 slug: "ep21-coaching-y-liderazgo-para-impasibles"
 simplecastId: "dc90218b-2bbf-4f9d-894e-d75a79523199"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/1DnRuF3YM4uze99j8zsLAX"
+appleUrl: "https://podcasts.apple.com/es/podcast/coaching-y-liderazgo-para-impasibles-ep21/id1652887570?i=1000636980396"
+ivooxUrl: "https://www.ivoox.com/coaching-liderazgo-para-impasibles-ep21-audios-mp3_rf_120323272_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Tenemos un episodio especial, diferente, y más laaaargo de lo habitual.&nbsp;</p>

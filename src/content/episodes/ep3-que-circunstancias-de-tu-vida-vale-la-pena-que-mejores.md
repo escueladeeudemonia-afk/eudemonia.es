@@ -6,6 +6,10 @@ episodeNumber: 3
 slug: "ep3-que-circunstancias-de-tu-vida-vale-la-pena-que-mejores"
 simplecastId: "ed3853b7-ae2d-4e80-97ee-45a19cc6b23a"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/74ZQ1bRrPEtg381VSl0BeJ"
+appleUrl: "https://podcasts.apple.com/es/podcast/ep3-qu%C3%A9-circunstancias-de-tu-vida-vale-la-pena-que-mejores/id1652887570?i=1000588029634"
+ivooxUrl: "https://www.ivoox.com/ep3-que-circunstancias-tu-vida-vale-audios-mp3_rf_97227737_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Dedico este episodio al segundo elemento de la fórmula de la felicidad de Seligman, las ‘<strong>Circunstancias de la Vida</strong>’. No te lo pierdas porque te cuento en qué vale la pena realmente que te esfuerces y enfoques porque te va a aportar felicidad y bienestar, y en qué es mejor que no te molestes mucho en esforzarte porque no hay evidencia de que esté asociado a mayor bienestar.&nbsp;</p>

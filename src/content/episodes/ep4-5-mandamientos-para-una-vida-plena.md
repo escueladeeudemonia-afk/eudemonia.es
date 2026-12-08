@@ -6,6 +6,10 @@ episodeNumber: 4
 slug: "ep4-5-mandamientos-para-una-vida-plena"
 simplecastId: "2c050bd8-dc55-467e-b4c1-5a3e8377b068"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/4kYlWRpAacgTh2TIWQu5BI"
+appleUrl: "https://podcasts.apple.com/es/podcast/ep4-5-mandamientos-para-una-vida-plena/id1652887570?i=1000590215977"
+ivooxUrl: "https://www.ivoox.com/ep4-5-mandamientos-para-vida-plena-audios-mp3_rf_99865806_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>En 2012 leí un libro singular sobre cómo vivir una vida plena. El libro ha sido recientemente publicado en español. Se trata de ‘<em>The top five regrests of the dying’</em>, de Bronnie Ware, que ha sido traducido como <strong>‘</strong><em><strong>Los cinco mandamientos para tener una vida plena’</strong></em>.&nbsp;</p>

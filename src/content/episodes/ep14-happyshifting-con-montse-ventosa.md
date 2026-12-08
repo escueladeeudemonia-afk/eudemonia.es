@@ -6,6 +6,10 @@ episodeNumber: 14
 slug: "ep14-happyshifting-con-montse-ventosa"
 simplecastId: "20b641ba-bc52-42f8-b62b-575b766d91f4"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/75ZCEZYgd4LNIWqb2LuTJW"
+appleUrl: "https://podcasts.apple.com/es/podcast/ep14-happyshifting-con-montse-ventosa/id1652887570?i=1000612994484"
+ivooxUrl: "https://www.ivoox.com/ep14-happyshifting-montse-ventosa-audios-mp3_rf_108200719_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Comparto conversación con Montse Ventosa, mujer fascinante. Inquieta, emprendedora, muy trabajadora y con vocación multicultural, la he admirado desde que la conocí, hace casi 20 años cuando Montse empezó a liderar el proyecto de <em>GreatPlaceToWork</em> en España.&nbsp;</p>

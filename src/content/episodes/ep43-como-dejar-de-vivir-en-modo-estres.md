@@ -6,6 +6,10 @@ episodeNumber: 43
 slug: "ep43-como-dejar-de-vivir-en-modo-estres"
 simplecastId: "fcff7eb6-e645-4a56-9fe0-938568a40ee6"
 draft: false
+spotifyUrl: "https://open.spotify.com/episode/3O2Em1GiJHy0vKck1rNCri"
+appleUrl: "https://podcasts.apple.com/es/podcast/c%C3%B3mo-dejar-de-vivir-en-modo-estr%C3%A9s-ep43/id1652887570?i=1000701393946"
+ivooxUrl: "https://www.ivoox.com/como-dejar-vivir-modo-estres-ep43-audios-mp3_rf_144054483_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <p>Vivimos atrapados en una rutina donde el estrés parece inevitable. Nos decimos que es «parte de la vida»; incluso “necesario para el éxito”; que hay que <strong>gestionar el estrés</strong> en lugar de eliminarlo.&nbsp;</p>
