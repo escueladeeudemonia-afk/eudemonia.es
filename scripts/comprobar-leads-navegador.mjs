@@ -235,7 +235,6 @@ try {
   const resources = [
     { resource: "libro", ...formulariosMailerLite.libro },
     { resource: "estoicismo", ...formulariosMailerLite.estoicismo },
-    { resource: "epistolas", ...formulariosMailerLite.epistolas },
   ];
   for (const resource of resources) {
     for (const mode of ["granted", "denied", "blocked", "missing"]) {
@@ -359,7 +358,7 @@ try {
     assert.deepEqual(interceptionErrors, []);
     console.log(`test_eudescore/${mode}: origen, ventana, payload, rechazo, éxito duplicado, gracias y recargas comprobados.`);
   }
-  console.log("16 escenarios: tres formularios MailerLite y Tally × cuatro modos de Analytics.");
+  console.log("12 escenarios: dos formularios MailerLite y Tally × cuatro modos de Analytics.");
   console.log("Sin altas, correos ni conversiones enviados a servicios reales. Email de prueba: test+ga4@example.invalid.");
 } finally {
   ws?.close();

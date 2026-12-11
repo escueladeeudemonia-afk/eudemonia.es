@@ -78,6 +78,8 @@ for (const slug of recommendedSlugs) {
 console.log(`Guía del podcast: ocho itinerarios y ${recommendedSlugs.length} destinos con reproductor comprobados.`);
 
 comprobarSuscripcion({ home, epistolas: await html("epistolas/index.html") });
+assert.equal((podcastIndex.match(/src="https:\/\/newsletter\.eudemonia\.es\/embed"/g) ?? []).length, 2, "Podcast: deben estar los dos formularios de Substack");
+assert.ok(!podcastIndex.includes("groot.mailerlite.com"), "Podcast: queda MailerLite");
 assert.ok((await html("libro/index.html")).includes('action="https://dashboard.mailerlite.com/jsonp/2756175/forms/202778184196818343/subscribe"'), "Libro: el formulario debe pertenecer a la cuenta nueva EDE");
 assert.ok(estoicismo.includes('action="https://dashboard.mailerlite.com/jsonp/2756175/forms/202778185704670640/subscribe"'), "Estoicismo: el formulario debe pertenecer a la cuenta nueva EDE");
 console.log("Suscripción de epístolas y acceso desde la home comprobados.");
