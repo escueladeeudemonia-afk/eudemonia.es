@@ -5,8 +5,8 @@ siguiente_id: 33
 estado_proyecto: activo
 responsable: Fran
 personas: Pablo Tovar (decisor), Toñi (podcast); deploy automático a producción en cada merge
-actualizado: 2026-12-01
-actualizado_por: Codex (reparación de estilos del panel, EDE-045)
+actualizado: 2026-12-11
+actualizado_por: Codex (formularios de Substack, EDE-048)
 ultima_sync_pm: 2026-10-19
 ---
 
@@ -34,6 +34,8 @@ ultima_sync_pm: 2026-10-19
 Leyenda Estado: `[ ]` pendiente · `[~]` en curso · `[!]` bloqueada · `[x]` hecha · `[-]` cancelada. Deadline con `!` = duro (externo, no se mueve).
 
 ### Detalle
+
+- **EDE-048 · Substack, 11-dic** — Fran autoriza publicar la sustitución de los tres cajetines de epístolas/podcast. Iframe oficial adaptable con privacidad y enlace alternativo; recursos MailerLite y Tally conservados. Check, pruebas, build/smoke y revisión visual móvil/escritorio aprobados. Pruebas MailerLite/GA4 interceptadas; un primer límite de tiempo falló con navegadores simultáneos y pasó al repetir aislado. Publicación y verificación final en `docs/2026-12-11-substack-formularios.md`. La sincronización de recursos se registra en el repo operativo; no cierra todo EDE-048.
 
 - **Estilos del panel · EDE-045 · 1-dic** — Fran comunica la pérdida del diseño. Confirmado CSS global 404 por servir el HTML desde un backend antiguo y los recursos desde la web actual. Corrección: panel/vista previa y recursos en el build web; solo API al servicio privado. Check, 93 pruebas, build/smoke y Chromium escritorio/móvil aprobados. Regresión con nginx real: falla con el proxy antiguo y pasa con la corrección, incluido login/logout y backend detenido. Hecho cuando: desplegado y verificado por HTTPS con estilos cargados; esta reparación no activa publicaciones ni cierra EDE-045. [Evidencia y seguimiento](docs/2026-12-01-panel-estilos.md).
 

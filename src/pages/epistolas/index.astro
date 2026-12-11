@@ -1,8 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import Base from "../../layouts/Base.astro";
-import MailerLiteForm from "../../components/MailerLiteForm.astro";
-import { suscripcionEpistolas } from "../../data/suscripcion.mjs";
+import SubstackForm from "../../components/SubstackForm.astro";
 
 const isDev = import.meta.env.DEV;
 const epistolas = (await getCollection("epistolas", ({ data }) => isDev || !data.draft)).sort(
@@ -54,7 +53,7 @@ const claves = [
       <p id="suscripcion-epistolas" class="mb-6 text-lg text-[var(--color-cuerpo)] leading-relaxed">
         Una carta al mes, para leer con calma. Gratis, y te puedes ir cuando quieras.
       </p>
-      <MailerLiteForm {...suscripcionEpistolas} leadMagnet="epistolas" submitLabel="Recibir las epístolas" />
+      <SubstackForm loading="eager" />
     </div>
   </section>
 

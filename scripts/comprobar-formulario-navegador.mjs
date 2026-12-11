@@ -6,9 +6,10 @@ import { createServer } from "node:http";
 import { mkdir, mkdtemp, readFile, rm } from "node:fs/promises";
 import { resolve, extname } from "node:path";
 import { setTimeout } from "node:timers/promises";
-import { suscripcionEpistolas, mailerliteFormAction } from "../src/data/suscripcion.mjs";
+import { formulariosMailerLite, mailerliteFormAction } from "../src/data/suscripcion.mjs";
 
-const { formId, grootId, redirectUrl } = suscripcionEpistolas;
+const { formId, grootId } = formulariosMailerLite.libro;
+const redirectUrl = "https://eudemonia.es/gracias/";
 const posts = [];
 const root = resolve("dist");
 const server = createServer(async (request, response) => {
@@ -83,7 +84,7 @@ try {
   });
   const evaluate = async (expression) => (await call("Runtime.evaluate", { expression, returnByValue: true })).result.value;
   await call("Fetch.enable", { patterns: [{ urlPattern: "*", requestStage: "Request" }] });
-  await call("Page.navigate", { url: `${origin}/epistolas/` });
+  await call("Page.navigate", { url: `${origin}/libro/` });
   let ready = false;
   for (let attempt = 0; attempt < 200; attempt++) {
     ready = await evaluate(`Boolean(window.ml_jQuery && window.ml_jQuery._data(document.querySelector('#mlb2-${grootId} form'), 'events')?.submit)`);

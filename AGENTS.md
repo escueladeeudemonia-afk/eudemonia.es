@@ -6,6 +6,12 @@ Web institucional de la Fundación Eudemonía (Astro 5 SSG + Tailwind 4, Docker/
 
 > Este `AGENTS.md` se reconstruyó el 2026-09-29 a partir de la versión que solo existía en la rama sin fusionar `codex/documenta-sesiones-septiembre` (14/25-sep). Fuente única de verdad para agentes; el `README.md` es la versión corta para humanos — si hay conflicto, manda este archivo y el código.
 
+## Suscripción editorial en Substack — 11-dic-2026
+
+Fran autoriza sustituir y publicar los cajetines de epístolas y podcast por el formulario oficial de **newsletter.eudemonia.es**. `SubstackForm.astro` comparte el iframe adaptable, título accesible, enlace alternativo y privacidad; `src/data/substack.mjs` centraliza las URLs públicas. El índice de epístolas contiene uno y el del podcast dos; sus anclas se conservan. Los artículos siguen enlazando a la misma suscripción.
+
+Libro y estoicismo conservan MailerLite y Eude-Score conserva Tally. Su envío posterior a Substack se gestiona en el repo operativo, sin claves en la web. El iframe de Substack no ofrece aquí un callback de alta verificado: no emitir `generate_lead` por cargarlo ni por pulsar su enlace. La regresión de MailerLite se comprueba ahora en `/libro/`, y los escenarios GA4 son dos recursos más Tally × cuatro modos. Detalle: `docs/2026-12-11-substack-formularios.md`. Esta decisión sustituye la configuración histórica de MailerLite para epístolas de los apartados posteriores.
+
 ## Panel editorial — despliegue del 26-nov-2026
 
 Fran encarga `/admin/` con login, epístolas, podcasts y formato normalizado al pegar. PR #99 autorizada y fusionada (`0acfa9b`); `/admin/` ya está desplegado con cuentas reales de Toñi y Fran en 1Password/EDE, login y vista previa comprobados. La web sigue estática; `editorial/server.mjs` aporta API privada, SQLite persistente y programador común. `EpistolaArticle.astro` y `PodcastArticle.astro` se comparten con la vista previa. No guardar borradores, sesiones ni claves en `public/`, Git o localStorage. `.editorial/` está excluido de Git y Docker.

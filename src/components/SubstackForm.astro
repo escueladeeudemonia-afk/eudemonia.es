@@ -1,0 +1,57 @@
+---
+import { substackEmbedUrl, substackSubscribeUrl } from "../data/substack.mjs";
+interface Props {
+  loading?: "eager" | "lazy";
+}
+const { loading = "lazy" } = Astro.props;
+---
+
+<div class="substack-signup">
+  <iframe
+    src={substackEmbedUrl}
+    title="Suscríbete a Eudemonía con Pablo Tovar en Substack"
+    width="480"
+    height="320"
+    loading={loading}
+    class="substack-signup__frame"
+  ></iframe>
+  <p class="substack-signup__links">
+    <a href={substackSubscribeUrl} target="_blank" rel="noopener noreferrer">Abrir el formulario en Substack <span aria-hidden="true">↗</span></a>
+    <span aria-hidden="true"> · </span>
+    <a href="/privacidad/">Privacidad</a>
+  </p>
+</div>
+
+<style>
+  .substack-signup {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid color-mix(in srgb, var(--color-granate) 18%, transparent);
+    border-top: 3px solid var(--color-granate);
+    border-radius: 1.25rem;
+    background: white;
+    box-shadow: 0 12px 32px -24px color-mix(in srgb, var(--color-granate) 45%, transparent);
+  }
+  .substack-signup__frame {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 320px;
+    border: 0;
+    background: white;
+  }
+  .substack-signup__links {
+    margin: 0;
+    padding: 0 1rem 1.25rem;
+    text-align: center;
+    font-size: 0.75rem;
+    line-height: 1.7;
+    color: var(--color-muted);
+  }
+  .substack-signup__links a {
+    color: inherit;
+    text-underline-offset: 3px;
+  }
+  .substack-signup__links a:hover { color: var(--color-granate); }
+</style>

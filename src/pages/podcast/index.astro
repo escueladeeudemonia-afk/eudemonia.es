@@ -1,10 +1,9 @@
 ---
 import { getCollection } from "astro:content";
 import Base from "../../layouts/Base.astro";
-import MailerLiteForm from "../../components/MailerLiteForm.astro";
+import SubstackForm from "../../components/SubstackForm.astro";
 import PodcastItineraryLinks from "../../components/PodcastItineraryLinks.astro";
 import { guiaPodcastHref } from "../../data/itinerarios-podcast";
-import { formulariosMailerLite } from "../../data/suscripcion.mjs";
 
 const isDev = import.meta.env.DEV;
 const episodes = (await getCollection("episodes", ({ data }) => isDev || !data.draft)).sort(
@@ -49,12 +48,7 @@ const platforms = [
 
         <div id="suscribirse" class="mx-auto w-full max-w-md scroll-mt-24 lg:col-start-2 lg:row-start-1 lg:row-span-2">
           <h2 class="mb-4 text-xl font-medium text-[var(--color-granate)]">Recibir las epístolas</h2>
-          <MailerLiteForm
-            {...formulariosMailerLite.epistolas}
-            leadMagnet="epistolas"
-            redirectUrl="https://eudemonia.es/gracias/"
-            submitLabel="Recibir las epístolas"
-          />
+          <SubstackForm loading="eager" />
           <p class="mt-3 text-sm text-center text-[var(--color-muted)]">
             Una carta al mes, gratis. Te puedes ir cuando quieras.
           </p>
@@ -149,14 +143,7 @@ const platforms = [
   <section class="bg-[var(--color-papel-soft)] px-6 py-12">
     <div class="mx-auto max-w-md text-center">
       <h2 class="mb-6 text-2xl font-medium text-[var(--color-granate)]">Recibir las epístolas</h2>
-      <MailerLiteForm
-        {...formulariosMailerLite.epistolas}
-        leadMagnet="epistolas"
-        redirectUrl="https://eudemonia.es/gracias/"
-        submitLabel="Recibir las epístolas"
-        instanceSuffix="final"
-        loadScript={false}
-      />
+      <SubstackForm />
       <p class="mt-3 text-sm text-[var(--color-muted)]">
         Una carta al mes, gratis. Te puedes ir cuando quieras.
       </p>
