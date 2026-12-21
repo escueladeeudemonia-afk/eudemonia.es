@@ -22,13 +22,15 @@ interface Props {
   noindex?: boolean;
   /** false para no pintar la cabecera y el pie estándar (borradores que proponen otros) */
   chrome?: boolean;
+  /** Las páginas de venta y confirmación conservan el pie legal sin menú superior. */
+  showHeader?: boolean;
   /** Desactivar medición en herramientas que procesan respuestas personales localmente. */
   analytics?: boolean;
   /** Hoja adicional para módulos con estilos propios */
   extraStylesheet?: string;
 }
 
-const { title, description, canonical, ogImage = "/og-default.jpg", noindex = false, chrome = true, analytics = true, extraStylesheet } = Astro.props;
+const { title, description, canonical, ogImage = "/og-default.jpg", noindex = false, chrome = true, showHeader = true, analytics = true, extraStylesheet } = Astro.props;
 const siteUrl = Astro.site?.toString().replace(/\/$/, "") ?? "https://eudemonia.es";
 const canonicalUrl = canonical ? new URL(canonical, siteUrl).href : `${siteUrl}${Astro.url.pathname}`.replace(/\/$/, "") || siteUrl;
 const ogImageUrl = ogImage.startsWith("http") ? ogImage : `${siteUrl}${ogImage}`;
@@ -84,7 +86,7 @@ const orgJsonLd = {
     <script type="application/ld+json" set:html={JSON.stringify(orgJsonLd)} />
   </head>
   <body class="min-h-screen flex flex-col">
-    {chrome && <Header />}
+    {chrome && showHeader && <Header />}
     <main class="flex-1">
       <slot />
     </main>

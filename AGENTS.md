@@ -6,6 +6,10 @@ Web institucional de la Fundación Eudemonía (Astro 5 SSG + Tailwind 4, Docker/
 
 > Este `AGENTS.md` se reconstruyó el 2026-09-29 a partir de la versión que solo existía en la rama sin fusionar `codex/documenta-sesiones-septiembre` (14/25-sep). Fuente única de verdad para agentes; el `README.md` es la versión corta para humanos — si hay conflicto, manda este archivo y el código.
 
+## CreaTuVida en la Fundación · 21-dic-2026
+
+Fran autoriza recuperar la venta y la confirmación en este dominio con los cuatro enlaces de la Fundación para el 5–7 de marzo de 2027, 12.ª edición según la corrección de Pablo del 28-nov. Mantener el pie sin cabecera en estas dos páginas. La factura conserva el servicio WP 3431. La cuenta y las automatizaciones se gestionan en el repositorio operativo con la API de EDE, nunca con el conector Stripe personal. La PR #71 y el programador del 22-feb siguen separados de esta publicación.
+
 ## Suscripción editorial en Substack — 11-dic-2026
 
 Fran autoriza sustituir y publicar los cajetines de epístolas y podcast por el formulario oficial de **newsletter.eudemonia.es**. `SubstackForm.astro` comparte el iframe adaptable, título accesible, enlace alternativo y privacidad; `src/data/substack.mjs` centraliza las URLs públicas. El índice de epístolas contiene uno y el del podcast dos; sus anclas se conservan. Los artículos siguen enlazando a la misma suscripción.
