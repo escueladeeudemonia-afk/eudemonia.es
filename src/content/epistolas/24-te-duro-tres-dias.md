@@ -83,11 +83,11 @@ draft: false
 
 <h4>Mirando hacia 2027: fechas para compartir</h4>
 
-<h4><strong>CreaTuVida · 13.ª edición · 5, 6 y 7 <strong>de marzo de 2027</strong> en Campello, Alicante.</h4>
+<h4><strong>CreaTuVida · 12.ª edición · 5, 6 y 7 <strong>de marzo de 2027</strong> en Campello, Alicante.</h4>
 
 <p>Tres días para hacer una pausa, tomar perspectiva y dedicar tiempo a reflexionar sobre cómo estamos viviendo y hacia dónde queremos dirigir nuestros próximos pasos.</p>
 
-<p>Los días <strong>5, 6 y 7 de marzo </strong> celebraremos la <strong>13.ª edición de CreaTuVida</strong> en la <strong>Residencia Salesiana</strong>.</p>
+<p>Los días <strong>5, 6 y 7 de marzo </strong> celebraremos la <strong>12.ª edición de CreaTuVida</strong> en la <strong>Residencia Salesiana</strong>.</p>
 
 <p>Recuerda que, si formas parte de la <strong>Escuela de Eudemonía</strong>, tienes un <strong>50% de descuento</strong>.</p>
 
