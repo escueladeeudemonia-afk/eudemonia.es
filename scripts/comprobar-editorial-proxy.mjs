@@ -53,6 +53,19 @@ try {
   }
   assert.ok(ready, 'Nginx no arrancó');
 
+  // El índice interno de nginx debe resolver la venta y gracias sin volver a redirigir.
+  for (const path of ['/creatuvida/', '/creatuvida/gracias-ctv/']) {
+    const query = '?utm_source=prueba&x=a%2Bb';
+    const short = await request(path.slice(0, -1) + query, { redirect: 'manual' });
+    assert.equal(short.status, 301);
+    assert.equal(short.headers.get('location'), path + query);
+    for (const suffix of ['', 'index.html']) {
+      const response = await request(path + suffix + query, { redirect: 'manual' });
+      assert.equal(response.status, 200, path + suffix);
+      assert.equal(await response.text(), await readFile(resolve('dist' + path + 'index.html'), 'utf8'));
+    }
+  }
+
   for (const path of ['/admin/', '/admin/vista-previa/']) {
     const response = await request(path);
     assert.equal(response.status, 200, path);

@@ -35,6 +35,8 @@ Leyenda Estado: `[ ]` pendiente · `[~]` en curso · `[!]` bloqueada · `[x]` he
 
 ### Detalle
 
+- **EUW-026 · 21-dic** — La publicación #112 redirigía también el índice interno de nginx. Se retiran las dos reglas de index.html y se añade una prueba con nginx real para las seis variantes, sin seguir redirecciones automáticamente.
+
 - **EUW-026 / EUW-027 · 21-dic** — Fran autoriza recuperar venta y gracias del 5–7 de marzo en el .es con los enlaces de la Fundación. Se retiran las seis redirecciones externas y se conserva la factura de WP 3431. El control de compilación comprueba ambas tarifas y el dominio. Sigue pendiente comprobar el cambio efectivo del 22-feb a las 00:00 de Madrid (PR #71).
 
 - **EDE-048 · Substack, 11-dic** — Fran autoriza publicar la sustitución de los tres cajetines de epístolas/podcast. Iframe oficial adaptable con privacidad y enlace alternativo; recursos MailerLite y Tally conservados. Check, pruebas, build/smoke y revisión visual móvil/escritorio aprobados. Pruebas MailerLite/GA4 interceptadas; un primer límite de tiempo falló con navegadores simultáneos y pasó al repetir aislado. Publicación y verificación final en `docs/2026-12-11-substack-formularios.md`. La sincronización de recursos se registra en el repo operativo; no cierra todo EDE-048.
