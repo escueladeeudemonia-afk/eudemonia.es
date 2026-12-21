@@ -84,7 +84,18 @@ assert.ok((await html("libro/index.html")).includes('action="https://dashboard.m
 assert.ok(estoicismo.includes('action="https://dashboard.mailerlite.com/jsonp/2756175/forms/202778185704670640/subscribe"'), "Estoicismo: el formulario debe pertenecer a la cuenta nueva EDE");
 console.log("Suscripción de epístolas y acceso desde la home comprobados.");
 
+const ventaCtv = await html("creatuvida/index.html");
 const graciasCtv = await html("creatuvida/gracias-ctv/index.html");
+const nginx = await readFile(new URL("../nginx.conf", import.meta.url), "utf8");
+assert.ok(!nginx.includes("escueladeeudemonia.com/creatuvida"), "La venta y gracias deben quedarse en la Fundación");
+for (const pagina of [ventaCtv, graciasCtv]) {
+  assert.doesNotMatch(pagina, /<header[ >]/);
+  assert.match(pagina, /<footer[ >]/);
+}
+assert.ok(ventaCtv.includes('rel="canonical" href="https://eudemonia.es/creatuvida/"'));
+const { catalog } = await import("./finish-creatuvida-early-bird-2027.mjs");
+const tarifas = ventaCtv.includes("Tarifa anticipada") ? catalog.early : catalog.normal;
+assert.deepEqual([...ventaCtv.matchAll(/href="(https:\/\/(?:book|buy)\.stripe\.com\/[^"]+)"/g)].map(m => m[1]), tarifas.map(t => t.url));
 assert.match(graciasCtv, /Gracias de corazón/);
 assert.match(graciasCtv, /content="noindex,nofollow"/);
 assert.match(graciasCtv, /href="https:\/\/eudemonia\.es\/creatuvida\/gracias-ctv\/"/);

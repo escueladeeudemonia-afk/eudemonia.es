@@ -35,6 +35,8 @@ Leyenda Estado: `[ ]` pendiente · `[~]` en curso · `[!]` bloqueada · `[x]` he
 
 ### Detalle
 
+- **EUW-026 / EUW-027 · 21-dic** — Fran autoriza recuperar venta y gracias del 5–7 de marzo en el .es con los enlaces de la Fundación. Se retiran las seis redirecciones externas y se conserva la factura de WP 3431. El control de compilación comprueba ambas tarifas y el dominio. Sigue pendiente comprobar el cambio efectivo del 22-feb a las 00:00 de Madrid (PR #71).
+
 - **EDE-048 · Substack, 11-dic** — Fran autoriza publicar la sustitución de los tres cajetines de epístolas/podcast. Iframe oficial adaptable con privacidad y enlace alternativo; recursos MailerLite y Tally conservados. Check, pruebas, build/smoke y revisión visual móvil/escritorio aprobados. Pruebas MailerLite/GA4 interceptadas; un primer límite de tiempo falló con navegadores simultáneos y pasó al repetir aislado. Publicación y verificación final en `docs/2026-12-11-substack-formularios.md`. La sincronización de recursos se registra en el repo operativo; no cierra todo EDE-048.
 
 - **Estilos del panel · EDE-045 · 1-dic** — Fran comunica la pérdida del diseño. Confirmado CSS global 404 por servir el HTML desde un backend antiguo y los recursos desde la web actual. Corrección: panel/vista previa y recursos en el build web; solo API al servicio privado. Check, 93 pruebas, build/smoke y Chromium escritorio/móvil aprobados. Regresión con nginx real: falla con el proxy antiguo y pasa con la corrección, incluido login/logout y backend detenido. Hecho cuando: desplegado y verificado por HTTPS con estilos cargados; esta reparación no activa publicaciones ni cierra EDE-045. [Evidencia y seguimiento](docs/2026-12-01-panel-estilos.md).
