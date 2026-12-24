@@ -140,3 +140,7 @@ Leyenda Estado: `[ ]` pendiente · `[~]` en curso · `[!]` bloqueada · `[x]` he
 - Proyecto nuevo Eudemonía Parejas, Frankfurt, ref `yziotwwfwxfiefwndebe`, en la organización autorizada por Pablo. El acceso de la aplicación se limita a las dos cuentas del piloto. No confundirlo con los permisos administrativos de la organización.
 - Remitente elegido por Pablo: `direccion@eudemonia.es`, buzón privado para Pablo y Vero. Buzón creado y primer acceso a Gmail completado por Pablo. Verificación en dos pasos activada y SMTP guardado por Pablo con clave de aplicación. Plantillas y URL de acceso configuradas. Recepción real todavía sin verificar. No utilizar contacto@ ni credenciales de Addventure.
 - Completar SMTP, URL de autenticación y prueba real por separado antes de presentar el proceso de acceso como disponible. Detalle: `docs/evaluacion-pareja.md`.
+
+## Navidad 2026 · 24 de diciembre
+
+Felicitación independiente en `public/navidad26/`, sin menú y con noindex. Vídeo de Tajamar bajo demanda y cinco cartas.
