@@ -1,0 +1,41 @@
+---
+import Base from "../layouts/Base.astro";
+
+import audio from "../assets/kairos/bienvenida.m4a?url";
+---
+
+<Base
+  title="Kairós · Bienvenida de Pablo Tovar | Fundación Eudemonía"
+  description="Escucha la bienvenida de Pablo Tovar a Kairós, la comunidad de WhatsApp de Eudemonía."
+  canonical="/kairos/"
+  chrome={false}
+  analytics={false}
+  noindex={true}
+>
+  <div class="mx-auto flex min-h-svh max-w-xl flex-col items-center px-5 py-7 text-center sm:px-8 sm:py-10">
+    <a class="eyebrow py-2 no-underline" href="/">Fundación Eudemonía</a>
+
+    <section class="my-auto w-full py-10" aria-labelledby="kairos">
+      <img
+        src="/equipo/pablo-tovar.webp" alt="Pablo Tovar" width="500" height="500"
+        class="mx-auto mb-6 size-28 rounded-full object-cover grayscale sm:size-36"
+      />
+      <h1 id="kairos" class="text-6xl text-[var(--color-granate)] sm:text-7xl">Kairós</h1>
+      <p class="mt-4 text-xl font-light sm:text-2xl">Te doy la bienvenida.</p>
+
+      <figure class="mx-auto my-8 max-w-md">
+        <figcaption class="mb-3 text-sm font-medium">Pablo Tovar</figcaption>
+        <audio controls preload="metadata" src={audio} aria-label="Bienvenida de Pablo Tovar a Kairós" class="w-full"></audio>
+        <a href={audio} class="mt-2 inline-block p-2 text-sm underline">Abrir el audio por separado</a>
+      </figure>
+
+      <p class="mx-auto mt-7 max-w-sm text-base leading-relaxed">
+        En el chat de <strong>Avisos</strong> de Kairós encontrarás mis audios.
+        Cada uno desaparece a las <strong>24&nbsp;horas</strong> de publicarlo.
+      </p>
+      <p class="mt-4 font-medium italic text-[var(--color-granate)]">Cuídate, P.</p>
+    </section>
+
+    <a href="/privacidad/" class="p-2 text-sm underline">Privacidad</a>
+  </div>
+</Base>

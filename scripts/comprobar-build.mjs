@@ -24,6 +24,15 @@ assert.match(estoicismo, /src="\/estoicismo\/video-estoicismo\.mp4"/);
 assert.ok((await stat(new URL("estoicismo/video-estoicismo.mp4", dist))).size > 20_000_000);
 assert.ok((await stat(new URL("estoicismo/reproductor-podcast.webp", dist))).size > 10_000);
 
+const kairos = await html("kairos/index.html");
+assert.ok(kairos.includes('rel="canonical" href="https://eudemonia.es/kairos/"'));
+assert.ok(kairos.includes('content="noindex,nofollow"'));
+assert.ok(!(await html("sitemap-0.xml")).includes("/kairos/"));
+const bienvenida = kairos.match(/<audio\b[^>]*\bcontrols\b[^>]*\bsrc="(\/_astro\/[^"]+\.m4a)"/)?.[1];
+assert.ok(bienvenida && kairos.includes('href="' + bienvenida + '"'), "Kairós necesita reproductor y enlace al mismo audio");
+assert.ok((await stat(new URL(bienvenida.slice(1), dist))).size > 100_000, "Falta la grabación de bienvenida");
+console.log("Kairós: reproductor, audio, enlace alternativo y exclusión del sitemap comprobados.");
+
 for (const name of ["cronotipo", "pittsburgh", "epworth", "atenas"]) {
   const page = await html(`descanso/${name}/index.html`);
   assert.match(page, /id="cookie-consent"/);
