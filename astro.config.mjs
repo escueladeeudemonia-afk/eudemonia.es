@@ -34,7 +34,7 @@ export default defineConfig({
         !/\/admin(?:\/|$)/.test(new URL(page).pathname) &&
         !/\/epistolas\/.+/.test(page) &&
         !/\/home-provisional\/$/.test(page) &&
-        !/\/kairos\/$/.test(page) &&
+        !/\/kairos\/bienvenida\/$/.test(page) &&
         !/\/gracias\/$/.test(page) &&
         !/\/creatuvida\/gracias-ctv\/$/.test(page) &&
         !/\/gracias-test\/$/.test(page) &&

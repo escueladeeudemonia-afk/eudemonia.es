@@ -24,8 +24,9 @@ assert.match(estoicismo, /src="\/estoicismo\/video-estoicismo\.mp4"/);
 assert.ok((await stat(new URL("estoicismo/video-estoicismo.mp4", dist))).size > 20_000_000);
 assert.ok((await stat(new URL("estoicismo/reproductor-podcast.webp", dist))).size > 10_000);
 
-const kairos = await html("kairos/index.html");
-assert.ok(kairos.includes('rel="canonical" href="https://eudemonia.es/kairos/"'));
+// El proxy de producción reserva /kairos/ para la redirección al canal de WhatsApp.
+const kairos = await html("kairos/bienvenida/index.html");
+assert.ok(kairos.includes('rel="canonical" href="https://eudemonia.es/kairos/bienvenida/"'));
 assert.ok(kairos.includes('content="noindex,nofollow"'));
 assert.ok(!(await html("sitemap-0.xml")).includes("/kairos/"));
 const bienvenida = kairos.match(/<audio\b[^>]*\bcontrols\b[^>]*\bsrc="(\/_astro\/[^"]+\.m4a)"/)?.[1];
