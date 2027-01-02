@@ -7,6 +7,10 @@ draft: false
 episodeNumber: 69
 simplecastId: d49dd558-8051-44f3-b832-59abc50505aa
 editorialVersion: 43d4dfc91090fe72ce3ef5d35f4f9d317a2b37c6324833a94e08ac16fc1f22c0
+spotifyUrl: "https://open.spotify.com/episode/1xCYcgDASvvOnirwTZRubw"
+appleUrl: "https://podcasts.apple.com/es/podcast/los-l%C3%ADderes-no-caen-se-degradan-liderazgo-2-ep69/id1652887570?i=1000807589457"
+ivooxUrl: "https://www.ivoox.com/lideres-no-caen-se-degradan-liderazgo-2-audios-mp3_rf_185361212_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <div data-editorial-revision="43d4dfc91090fe72ce3ef5d35f4f9d317a2b37c6324833a94e08ac16fc1f22c0">

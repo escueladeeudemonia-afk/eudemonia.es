@@ -7,6 +7,10 @@ draft: false
 episodeNumber: 70
 simplecastId: 46b09f02-ad10-42eb-b3c8-08b74c7c38da
 editorialVersion: e0a33f7faf3e569a00de82a888ccb4b683f3b78d07293bb9304aecc8fd773cf3
+spotifyUrl: "https://open.spotify.com/episode/2G97W0rKehZmAmwFECQso0"
+appleUrl: "https://podcasts.apple.com/es/podcast/descansar-sin-pedir-perd%C3%B3n-descanso-y-buena-vida-3-ep70/id1652887570?i=1000810394862"
+ivooxUrl: "https://www.ivoox.com/descansar-sin-pedir-perdon-descanso-buena-vida-audios-mp3_rf_186158772_1.html"
+amazonUrl: "https://music.amazon.es/podcasts/8d6522b1-8e8f-4f04-a986-86a58b6758ae/eudemon%C3%ADa-con-pablo-tovar"
 ---
 
 <div data-editorial-revision="e0a33f7faf3e569a00de82a888ccb4b683f3b78d07293bb9304aecc8fd773cf3">
